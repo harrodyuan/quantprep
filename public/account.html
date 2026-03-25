@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <title>Account - QuantPrep</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@0.344.0"></script>
+    <style>
+        .account-page {
+            min-height: 100vh;
+            background: var(--bg-body);
+        }
+        
+        .account-header {
+            background: var(--bg-surface);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .account-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+        
+        .account-logo .highlight {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .account-nav {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+        
+        .account-nav a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9375rem;
+            font-weight: 500;
+        }
+        
+        .account-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .account-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 2rem;
+        }
+        
+        .account-section {
+            background: var(--bg-surface);
+            border-radius: var(--radius-xl);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+        }
+        
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .section-header h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .info-row:last-child {
+            border-bottom: none;
+        }
+        
+        .info-label {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+        
+        .info-value {
+            font-size: 0.9375rem;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+        
+        .subscription-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            padding: 0.375rem 0.75rem;
+            border-radius: 2rem;
+            font-size: 0.8125rem;
+            font-weight: 600;
+        }
+        
+        .badge-free {
+            background: var(--bg-body);
+            color: var(--text-secondary);
+        }
+        
+        .badge-premium {
+            background: linear-gradient(135deg, var(--primary-light) 0%, #e0e7ff 100%);
+            color: var(--primary-dark);
+        }
+        
+        .btn-account {
+            padding: 0.625rem 1.25rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .btn-upgrade {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
+            color: white;
+            border: none;
+        }
+        
+        .btn-upgrade:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+        }
+        
+        .btn-outline:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-danger {
+            background: transparent;
+            border: 1px solid #fecaca;
+            color: #dc2626;
+        }
+        
+        .btn-danger:hover {
+            background: #fef2f2;
+        }
+        
+        .progress-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .progress-stat {
+            text-align: center;
+            padding: 1rem;
+            background: var(--bg-body);
+            border-radius: var(--radius-lg);
+        }
+        
+        .progress-stat .value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .progress-stat .label {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        
+        .loading-state {
+            text-align: center;
+            padding: 3rem;
+            color: var(--text-secondary);
+        }
+        
+        .logout-section {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .account-content {
+                padding: 1rem;
+            }
+            
+            .progress-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="account-page">
+        <header class="account-header">
+            <a href="/" class="account-logo">
+                <i data-lucide="bar-chart-2"></i>
+                <span>Quant<span class="highlight">Prep</span></span>
+            </a>
+            <nav class="account-nav">
+                <a href="/">← Back to Dashboard</a>
+            </nav>
+        </header>
+        
+        <div class="account-content">
+            <h1 class="account-title">Account Settings</h1>
+            
+            <div id="loading" class="loading-state">
+                <i data-lucide="loader-2" style="animation: spin 1s linear infinite;"></i>
+                <p>Loading account...</p>
+            </div>
+            
+            <div id="account-details" style="display: none;">
+                <!-- Profile Section -->
+                <div class="account-section">
+                    <div class="section-header">
+                        <h3><i data-lucide="user" style="width:20px;height:20px;"></i> Profile</h3>
+                        <button class="btn-account btn-outline" onclick="editProfile()">Edit</button>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Name</span>
+                        <span class="info-value" id="user-name">-</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Email</span>
+                        <span class="info-value" id="user-email">-</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Member since</span>
+                        <span class="info-value" id="user-since">-</span>
+                    </div>
+                </div>
+                
+                <!-- Subscription Section -->
+                <div class="account-section">
+                    <div class="section-header">
+                        <h3><i data-lucide="credit-card" style="width:20px;height:20px;"></i> Subscription</h3>
+                        <div id="subscription-actions"></div>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Current Plan</span>
+                        <span id="subscription-badge"></span>
+                    </div>
+                    <div class="info-row" id="billing-row" style="display: none;">
+                        <span class="info-label">Next billing date</span>
+                        <span class="info-value" id="billing-date">-</span>
+                    </div>
+                </div>
+                
+                <!-- Progress Section -->
+                <div class="account-section">
+                    <div class="section-header">
+                        <h3><i data-lucide="trending-up" style="width:20px;height:20px;"></i> Your Progress</h3>
+                    </div>
+                    <div class="progress-section">
+                        <div class="progress-stat">
+                            <div class="value" id="completed-count">0</div>
+                            <div class="label">Completed</div>
+                        </div>
+                        <div class="progress-stat">
+                            <div class="value" id="total-count">0</div>
+                            <div class="label">Total Questions</div>
+                        </div>
+                        <div class="progress-stat">
+                            <div class="value" id="completion-rate">0%</div>
+                            <div class="label">Completion</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Danger Zone -->
+                <div class="account-section" style="border-color: #fecaca;">
+                    <div class="section-header" style="border-color: #fecaca;">
+                        <h3 style="color: #dc2626;"><i data-lucide="alert-triangle" style="width:20px;height:20px;"></i> Danger Zone</h3>
+                    </div>
+                    <div class="info-row">
+                        <div>
+                            <div class="info-value">Reset Progress</div>
+                            <div class="info-label">Clear all your completed questions</div>
+                        </div>
+                        <button class="btn-account btn-danger" onclick="resetProgress()">Reset</button>
+                    </div>
+                </div>
+                
+                <div class="logout-section">
+                    <button class="btn-account btn-outline" onclick="logout()">
+                        <i data-lucide="log-out" style="width:16px;height:16px;"></i>
+                        Sign Out
+                    </button>
+                </div>
+            </div>
+            
+            <div id="login-prompt" style="display: none;">
+                <div class="account-section" style="text-align: center; padding: 3rem;">
+                    <i data-lucide="user-x" style="width:48px;height:48px;color:var(--text-muted);margin-bottom:1rem;"></i>
+                    <h3 style="margin-bottom: 0.5rem;">Not logged in</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Please sign in to view your account.</p>
+                    <a href="/login" class="btn-account btn-upgrade">Sign In</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <style>
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+    
+    <script>
+        lucide.createIcons();
+        
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        
+        async function loadAccount() {
+            const token = localStorage.getItem('token');
+            const loadingEl = document.getElementById('loading');
+            const detailsEl = document.getElementById('account-details');
+            const loginEl = document.getElementById('login-prompt');
+            
+            if (!token) {
+                loadingEl.style.display = 'none';
+                loginEl.style.display = 'block';
+                return;
+            }
+            
+            try {
+                const response = await fetch('/api/auth/me', {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                
+                if (!response.ok) {
+                    throw new Error('Session expired');
+                }
+                
+                const data = await response.json();
+                const user = data.user;
+                
+                // Populate user info
+                document.getElementById('user-name').textContent = user.name || 'Not set';
+                document.getElementById('user-email').textContent = user.email;
+                document.getElementById('user-since').textContent = new Date(user.created_at).toLocaleDateString();
+                
+                // Subscription badge
+                const badgeEl = document.getElementById('subscription-badge');
+                const actionsEl = document.getElementById('subscription-actions');
+                
+                if (user.subscription_tier === 'premium') {
+                    badgeEl.innerHTML = '<span class="subscription-badge badge-premium"><i data-lucide="crown" style="width:14px;height:14px;"></i> Premium</span>';
+                    actionsEl.innerHTML = '<button class="btn-account btn-danger" onclick="cancelSubscription()">Cancel</button>';
+                    document.getElementById('billing-row').style.display = 'flex';
+                } else {
+                    badgeEl.innerHTML = '<span class="subscription-badge badge-free">Free</span>';
+                    actionsEl.innerHTML = '<a href="/pricing" class="btn-account btn-upgrade">Upgrade to Premium</a>';
+                }
+                
+                // Progress stats
+                document.getElementById('completed-count').textContent = user.completedQuestions || 0;
+                document.getElementById('total-count').textContent = '313'; // Total brainteasers
+                const rate = user.completedQuestions ? Math.round((user.completedQuestions / 313) * 100) : 0;
+                document.getElementById('completion-rate').textContent = rate + '%';
+                
+                loadingEl.style.display = 'none';
+                detailsEl.style.display = 'block';
+                lucide.createIcons();
+                
+            } catch (err) {
+                console.error('Error loading account:', err);
+                localStorage.removeItem('token');
+                localStorage.removeItem('user');
+                loadingEl.style.display = 'none';
+                loginEl.style.display = 'block';
+            }
+        }
+        
+        function logout() {
+            localStorage.removeItem('token');
+            localStorage.removeItem('user');
+            window.location.href = '/';
+        }
+        
+        function editProfile() {
+            const nameEl = document.getElementById('user-name');
+            const currentName = nameEl.textContent;
+            const section = nameEl.closest('.account-section');
+            const editBtn = section.querySelector('.section-header button');
+            
+            // Replace name display with input
+            nameEl.innerHTML = `<input type="text" id="edit-name" class="form-input" value="${currentName === 'Not set' ? '' : currentName}" placeholder="Your name" style="padding:0.5rem 0.75rem;font-size:0.9375rem;border:1px solid var(--border);border-radius:8px;background:var(--bg-surface);color:var(--text-primary);width:200px;">`;
+            
+            editBtn.textContent = 'Save';
+            editBtn.onclick = async () => {
+                const newName = document.getElementById('edit-name').value.trim();
+                const token = localStorage.getItem('token');
+                
+                try {
+                    const response = await fetch('/api/auth/profile', {
+                        method: 'PUT',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Authorization': `Bearer ${token}`
+                        },
+                        body: JSON.stringify({ name: newName })
+                    });
+                    
+                    const data = await response.json();
+                    if (!response.ok) throw new Error(data.error);
+                    
+                    nameEl.textContent = newName || 'Not set';
+                    editBtn.textContent = 'Edit';
+                    editBtn.onclick = () => editProfile();
+                    
+                    // Update localStorage
+                    const userData = JSON.parse(localStorage.getItem('user') || '{}');
+                    userData.name = newName;
+                    localStorage.setItem('user', JSON.stringify(userData));
+                } catch (err) {
+                    alert(err.message || 'Failed to update profile');
+                }
+            };
+        }
+        
+        async function cancelSubscription() {
+            if (!confirm('Are you sure you want to cancel your subscription? You will lose access to premium features at the end of your billing period.')) {
+                return;
+            }
+            
+            const token = localStorage.getItem('token');
+            try {
+                const response = await fetch('/api/cancel-subscription', {
+                    method: 'POST',
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                
+                if (response.ok) {
+                    alert('Subscription cancelled successfully.');
+                    window.location.reload();
+                } else {
+                    const data = await response.json();
+                    alert(data.error || 'Failed to cancel subscription');
+                }
+            } catch (err) {
+                alert('Failed to cancel subscription');
+            }
+        }
+        
+        async function resetProgress() {
+            if (!confirm('Are you sure you want to reset all your progress? This cannot be undone.')) {
+                return;
+            }
+            
+            const token = localStorage.getItem('token');
+            try {
+                const response = await fetch('/api/progress', {
+                    method: 'DELETE',
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                
+                if (!response.ok) {
+                    const data = await response.json();
+                    throw new Error(data.error);
+                }
+                
+                localStorage.removeItem('completedQuestions');
+                alert('Progress reset successfully!');
+                window.location.reload();
+            } catch (err) {
+                alert(err.message || 'Failed to reset progress');
+            }
+        }
+        
+        loadAccount();
+    </script>
+</body>
+</html>

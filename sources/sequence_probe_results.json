@@ -1,0 +1,207 @@
+[
+  {
+    "provider": "optiver",
+    "id": 1,
+    "data": {
+      "label": "$$13,\\enspace 24,\\enspace 57,\\enspace 156 ,\\enspace ...$$",
+      "answerOptions": [
+        {
+          "answerText": 443,
+          "isCorrect": false
+        },
+        {
+          "answerText": 464,
+          "isCorrect": false
+        },
+        {
+          "answerText": 451,
+          "isCorrect": false
+        },
+        {
+          "answerText": 445,
+          "isCorrect": false
+        },
+        {
+          "answerText": 453,
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The sequence begins with an initial number \\(13\\). Each subsequent term is derived by adding a difference to the previous term. This difference started at \\(11\\) and is multiplied by a factor \\(3\\) after each step. As a result, the differences follow a geometric progression: \\(11, 33, 99\\), etc. This pattern leads to rapidly increasing differences and, consequently, rapidly increasing sequence terms. The full sequence generated is \\(13, 24, 57, 156, 453\\), with the final term being the correct answer: \\(453\\).",
+      "id": 2
+    }
+  },
+  {
+    "provider": "optiver",
+    "id": 2,
+    "data": {
+      "label": "$$\\frac{5}{6},\\enspace \\frac{14}{8},\\enspace \\frac{23}{9},\\enspace \\frac{32}{11},\\enspace \\frac{41}{12},\\enspace \\frac{50}{14} ,\\enspace ...$$",
+      "answerOptions": [
+        {
+          "answerText": "$$\\frac{58}{16}$$",
+          "isCorrect": false
+        },
+        {
+          "answerText": "$$\\frac{59}{16}$$",
+          "isCorrect": false
+        },
+        {
+          "answerText": "$$\\frac{58}{15}$$",
+          "isCorrect": false
+        },
+        {
+          "answerText": "$$\\frac{60}{15}$$",
+          "isCorrect": false
+        },
+        {
+          "answerText": "$$\\frac{59}{15}$$",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "This sequence features fractions with numerators and denominators following separate patterns. The numerator increases by \\(9\\) each step, while the denominator alternates between increasing by \\(1\\) and by \\(2\\). The correct next fraction in the sequence is \\(\\frac{59}{15}\\).",
+      "id": 3
+    }
+  },
+  {
+    "provider": "optiver",
+    "id": 3,
+    "data": {
+      "label": "$$10,\\enspace 29,\\enspace 54,\\enspace 85,\\enspace 122,\\enspace 165 ,\\enspace ...$$",
+      "answerOptions": [
+        {
+          "answerText": 204,
+          "isCorrect": false
+        },
+        {
+          "answerText": 214,
+          "isCorrect": true
+        },
+        {
+          "answerText": 221,
+          "isCorrect": false
+        },
+        {
+          "answerText": 196,
+          "isCorrect": false
+        },
+        {
+          "answerText": 216,
+          "isCorrect": false
+        }
+      ],
+      "explanation": "This sequence starts with the number \\(10\\). It then increases by an amount that itself increases by a constant value each step. The initial change is \\(19\\) and it increases by \\(6\\) each time. The correct answer is the next value in the sequence, which is \\(214\\).",
+      "id": 4
+    }
+  },
+  {
+    "provider": "optiver",
+    "id": 4,
+    "data": {
+      "label": "$$2,\\enspace 3,\\enspace 6,\\enspace 10,\\enspace 17 ,\\enspace ...$$",
+      "answerOptions": [
+        {
+          "answerText": 33,
+          "isCorrect": false
+        },
+        {
+          "answerText": 29,
+          "isCorrect": false
+        },
+        {
+          "answerText": 28,
+          "isCorrect": true
+        },
+        {
+          "answerText": 20,
+          "isCorrect": false
+        },
+        {
+          "answerText": 22,
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The sequence is solved by observing the underlying difference sequence. The differences sequence starts with \\(1\\) and \\(3\\), then each subsequent difference is the sum of the two preceding ones, forming a sequence like \\(1, 3, 4, 7, 11\\). This pattern results in a series where each difference term grows increasingly larger than the previous, reflecting the characteristic expansion seen in Fibonacci sequences. The final answer is obtained by taking the last value of the difference sequence and adding it to the last value of the original sequence.",
+      "id": 5
+    }
+  },
+  {
+    "provider": "optiver",
+    "id": 5,
+    "data": {
+      "label": "$$11,\\enspace 17,\\enspace 23,\\enspace 31,\\enspace 41,\\enspace 47,\\enspace 59 ,\\enspace ...$$",
+      "answerOptions": [
+        {
+          "answerText": 67,
+          "isCorrect": true
+        },
+        {
+          "answerText": 73,
+          "isCorrect": false
+        },
+        {
+          "answerText": 75,
+          "isCorrect": false
+        },
+        {
+          "answerText": 71,
+          "isCorrect": false
+        },
+        {
+          "answerText": 69,
+          "isCorrect": false
+        }
+      ],
+      "explanation": "This sequence is generated by listing prime numbers and skipping every other one. Starting from \\(11\\), it skips the next prime, includes the one after that, and so on. The sequence that follows is: \\(11, 17, 23, 31, 41, 47, 59\\), and the next term following this pattern is \\(67\\).",
+      "id": 6
+    }
+  },
+  {
+    "provider": "akuna-capital",
+    "id": 1,
+    "data": {
+      "label": " \\(M,\\)\\(\\enspace O,\\)\\(\\enspace Q,\\)\\(\\enspace S,\\)\\(\\enspace U,\\) \\( \\enspace \\)...",
+      "answer": "W",
+      "explanation": "Sequence of alphabet letters where \\(1\\) letter is skipped.",
+      "id": 2
+    }
+  },
+  {
+    "provider": "akuna-capital",
+    "id": 2,
+    "data": {
+      "label": " \\(3,\\)\\(\\enspace 30,\\)\\(\\enspace 39,\\)\\(\\enspace 390,\\)\\(\\enspace 399,\\) \\( \\enspace \\)...",
+      "answer": 3990,
+      "explanation": "This sequence alternates between multiplying by \\(10\\) and adding \\(9\\).",
+      "id": 3
+    }
+  },
+  {
+    "provider": "akuna-capital",
+    "id": 3,
+    "data": {
+      "label": " \\(495673,\\)\\(\\enspace 567349,\\)\\(\\enspace 734956,\\)\\(\\enspace 349567,\\)\\(\\enspace 673495,\\) \\( \\enspace \\)...",
+      "answer": "956734",
+      "explanation": "Unique permutation sequence of a \\(6\\)-digit number using various permutation rules. Every number is only once on a given position.",
+      "id": 4
+    }
+  },
+  {
+    "provider": "akuna-capital",
+    "id": 4,
+    "data": {
+      "label": " \\(94,\\)\\(\\enspace 10,\\)\\(\\enspace -92,\\)\\(\\enspace 4,\\)\\(\\enspace -26,\\)\\(\\enspace -38,\\)\\(\\enspace -20,\\) \\( \\enspace \\)...",
+      "answer": -28,
+      "explanation": "The first \\(3\\) terms are random, but from the \\(4\\)th term onward, the term is calculated by taking the average of the three previous terms.",
+      "id": 5
+    }
+  },
+  {
+    "provider": "akuna-capital",
+    "id": 5,
+    "data": {
+      "label": " \\(12,\\)\\(\\enspace 69,\\)\\(\\enspace 81,\\)\\(\\enspace 150,\\)\\(\\enspace 231,\\) \\( \\enspace \\)...",
+      "answer": 381,
+      "explanation": "Each term is the sum of the two preceding terms.",
+      "id": 6
+    }
+  }
+]

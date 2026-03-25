@@ -1,0 +1,1097 @@
+[
+  {
+    "question": "3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23 1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;57&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;137 1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "332",
+      "331",
+      "322",
+      "314",
+      "194.5"
+    ],
+    "answer": "332",
+    "explanation": "The first two numbers form the base of this sequence. The third number is twice the second number plus the first number. The fourth number is twice the third number plus the second number, etc.",
+    "type": "special"
+  },
+  {
+    "question": "11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;28&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;39&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "60",
+      "57",
+      "52",
+      "53",
+      "56"
+    ],
+    "answer": "52",
+    "explanation": "The step sizes are prime numbers, 2 3 5 7 11, the next step size is 13.",
+    "type": "normal"
+  },
+  {
+    "question": "54&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "21",
+      "16",
+      "15",
+      "3",
+      "27"
+    ],
+    "answer": "16",
+    "explanation": "Do not get distracted by the noise, the sequence you need to pay attention to is at the odd positions. Every next number is multiplied by 2/3.",
+    "type": "normal"
+  },
+  {
+    "question": "7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;35&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "82",
+      "84",
+      "98",
+      "105",
+      "70"
+    ],
+    "answer": "84",
+    "explanation": "The even numbers at position n are the sum of (n-1) and (n-3). The uneven numbers at position n are the sum of (n-1) and (n-2).",
+    "type": "normal"
+  },
+  {
+    "question": "9^19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10^18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11^17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12^16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "12^15",
+      "13^15",
+      "14^16",
+      "11^17",
+      "7^16"
+    ],
+    "answer": "13^15",
+    "explanation": "In the base, the increments are +1 +2 +3 +4, in the power it is -1 -2 -3 -4.",
+    "type": "special"
+  },
+  {
+    "question": "18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "34",
+      "20",
+      "17",
+      "18",
+      "16"
+    ],
+    "answer": "16",
+    "explanation": "There are 2 sequences here. The first, third, fifth and seventh number have a changes of +5, -4, +3, and the other numbers have the changes -7, +8, and the change to the question mark should be the sixth number minus 9.",
+    "type": "normal"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "45",
+      "68",
+      "48",
+      "58",
+      "55"
+    ],
+    "answer": "48",
+    "explanation": "There are 2 sequences here. The first, third, fifth and seventh number have a changes of +5, +8, +13 (can be a form of many sequences: a Fibonacci sequence, prime increments, etc), and the other numbers multiply by 2, so the question mark should be the sixth number times 2.",
+    "type": "normal"
+  },
+  {
+    "question": "4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "95",
+      "62",
+      "127",
+      "70",
+      "103"
+    ],
+    "answer": "95",
+    "explanation": "Do not get distracted by the noise, only look at the numbers at uneven positions. There, we have that each next number is * 3 - 1",
+    "type": "special"
+  },
+  {
+    "question": "6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "42",
+      "41",
+      "27",
+      "60",
+      "29"
+    ],
+    "answer": "27",
+    "explanation": "There are two series: the first-, third-, fifth number, and the second-, fourth, sixth number. Both series have a fixed increment.",
+    "type": "normal"
+  },
+  {
+    "question": "2/3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1/6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5/6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1/12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;53/60&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1/20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "121/140",
+      "113/140",
+      "137/140",
+      "143/140",
+      "127/140"
+    ],
+    "answer": "127/140",
+    "explanation": "Look at the difference between each number and reduce the fractions. The changes are: -1/2, +2/3, -3/4, +4/5, -5/6, so the  question mark should be 1/20 + 6/7, or 7/140 + 120/140.",
+    "type": "special"
+  },
+  {
+    "question": "1/3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;46&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;121&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "242",
+      "167",
+      "363",
+      "259",
+      "192"
+    ],
+    "answer": "259",
+    "explanation": "The first two numbers form the base of this sequence. From position n >= 3 onwards, we have (n-1) + 3 * (n-2)",
+    "type": "special"
+  },
+  {
+    "question": "186&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;62&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;31&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "4",
+      "10",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": "4",
+    "explanation": "The sequence changes by /3, /2, -1, /3, /2 and finally -1",
+    "type": "normal"
+  },
+  {
+    "question": "87&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;72&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "17",
+      "53",
+      "14",
+      "50",
+      "46"
+    ],
+    "answer": "53",
+    "explanation": "The first number minus the second number is the third number. The third number minus the fourth number is the fifth number. The fifth number minus the sixth number is the question mark.",
+    "type": "normal"
+  },
+  {
+    "question": "21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "58",
+      "-22",
+      "9",
+      "42",
+      "11"
+    ],
+    "answer": "42",
+    "explanation": "- 1 + 2 - 4 + 8 - 16 + 32, in other words, the increment doubles each time and the sign switches from positive/negative.",
+    "type": "normal"
+  },
+  {
+    "question": "31&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;84&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;181&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;456&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "1249",
+      "1445",
+      "1275",
+      "1231",
+      "1211"
+    ],
+    "answer": "1249",
+    "explanation": "The sequence becomes clear if you look at the increments: +5, +13, +35, +97 and +275. In these increments, there is a sequence where the next increment is (*3-2), (*3-4), (*3-8), (*3-16). The *3 is stable, but the -x is doubling each time. So, from the sixth number to the question mark, the increment is equal to 275 * 3 - 32.",
+    "type": "normal"
+  },
+  {
+    "question": "17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;54&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "58",
+      "40.5",
+      "27",
+      "43.5",
+      "29"
+    ],
+    "answer": "43.5",
+    "explanation": "The sequence -1, +2, *3, /4, and then it starts all over. So, we have again -1, +2, and the final answer is *3",
+    "type": "normal"
+  },
+  {
+    "question": "3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2^2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60/12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "12/2",
+      "7",
+      "49/7",
+      "6",
+      "60/10"
+    ],
+    "answer": "6",
+    "explanation": "The 3 occurs once, the 4 occurs twice, the 5 occurs three times, so next is the 6. The first time, the number is always written normally.",
+    "type": "special"
+  },
+  {
+    "question": "5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;41&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "123",
+      "134",
+      "116",
+      "150",
+      "139"
+    ],
+    "answer": "139",
+    "explanation": "This is a tribonacci sequence. After the third number, the next number is always the sum of the previous three numbers.",
+    "type": "normal"
+  },
+  {
+    "question": "29&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;53&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;71&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "84",
+      "83",
+      "74",
+      "79",
+      "73"
+    ],
+    "answer": "79",
+    "explanation": "This sequence starts at a prime number, skips the next prime number and continues with the next prime number: it repeats this pattern.",
+    "type": "normal"
+  },
+  {
+    "question": "1/9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3/9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3/11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5/11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5/13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "7/15",
+      "9/15",
+      "5/15",
+      "6/13",
+      "7/13"
+    ],
+    "answer": "7/13",
+    "explanation": "The pattern for numerators is +2, 0, +2, 0 and for the denominators is 0, +2, 0, +2.",
+    "type": "special"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;28&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;68&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;74&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "80",
+      "148",
+      "146",
+      "68",
+      "128"
+    ],
+    "answer": "148",
+    "explanation": "The sequence has a fixed increment and multiplication after each other.",
+    "type": "normal"
+  },
+  {
+    "question": "67&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;53&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "5",
+      "40",
+      "66",
+      "39",
+      "34"
+    ],
+    "answer": "40",
+    "explanation": "The first number minus the second number is the third number. The third number minus the fourth number is the fifth number. The fifth number minus the sixth number is the question mark.",
+    "type": "normal"
+  },
+  {
+    "question": "5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10/4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22/8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;29&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34/12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "43",
+      "39",
+      "35",
+      "37",
+      "41"
+    ],
+    "answer": "41",
+    "explanation": "This one is tricky at first sight, but is very easy: there are 2 sequences. One is the normal numbers, the other is the fractions. The numerators have a fixed increment, the denumerators have a fixed increment, and the round numbers have a fixed increment as well.",
+    "type": "special"
+  },
+  {
+    "question": "1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;64/5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;125/8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;216/13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "343/17",
+      "343/21",
+      "341/23",
+      "512/17",
+      "512/21"
+    ],
+    "answer": "343/21",
+    "explanation": "The numerators are the cubed values of the sequence 1, 2, 3, 4, etc, so 1, 8, 27, 64, 125, etc. The denominators are a Fibonacci sequence.",
+    "type": "special"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6 1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "5 1/4",
+      "46",
+      "33",
+      "36",
+      "5 3/4"
+    ],
+    "answer": "5 3/4",
+    "explanation": "The sequence is as follows: *2, +10, /4, *2, +10 and then we should do another /4.",
+    "type": "special"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;59&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "179.5",
+      "176",
+      "182",
+      "177.5",
+      "178"
+    ],
+    "answer": "182",
+    "explanation": "This is one of the hardest sequences in this quiz. Every next number at position N+1, is defined as the previous number P times (N)/2 and then you add (N-1). So, if the first number (at position N=1) is 6, the next number is calculated as 6 * (1/2) + (1-1) = 3.",
+    "type": "special"
+  },
+  {
+    "question": "The 7th letter in the sequence ABBCCC- is?",
+    "answer": "D",
+    "explanation": "First letter occurs once, second letter occurs twice, third letter three times, so now it's time for the fourth letter."
+  },
+  {
+    "question": "The 7th letter in the sequence ACEGIK- is?",
+    "answer": "M",
+    "explanation": "All are odd positioned letters, starting with A."
+  },
+  {
+    "question": "17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;29&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-116&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-104&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;416&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;428&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "-1712",
+    "explanation": "There are two constants that determine the changes. From the first number, the increment is 12. Next, the number is multiplied by -4. Then again 12 is added, and the next number is multiplied by -4. And so forth."
+  },
+  {
+    "question": "12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "-2",
+    "explanation": "There are two constants that determine the changes. From the first number, the increment is -7. Next, the number is multiplied by 2. Then again -7 is added, and the next number is multiplied by 2. And so forth."
+  },
+  {
+    "question": "9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;62.75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "193.25",
+    "explanation": "This is one of the hardest sequences in this quiz. Every next number at position N+1, is defined as the previous number P times (N)/2 and then you add (N-1). So, if the first number (at position N=1) is 6, the next number is calculated as 6 * (1/2) + (1-1) = 3."
+  },
+  {
+    "question": "AYD YCU CWF ?",
+    "answer": "WES",
+    "explanation": "At each position the letter is flipped to the other side of the alphabet and increased or decreased, depending on which direction moves to 'the middle'. So after flipping, A-M are moving up, N-Z are moving down."
+  },
+  {
+    "question": "4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;144&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;256&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "864",
+    "explanation": "The first two numbers form the base. Every even number is squared. Every odd number is multiplied by 6."
+  },
+  {
+    "question": "9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "72",
+    "explanation": "The first two numbers form the base. Then, there are two constants: every even number increases by 11. Every odd number is multiplied by 2."
+  },
+  {
+    "question": "BCF CEI DGL ?",
+    "answer": "EIO",
+    "explanation": "The first letter is increased to the next letter, the second skips one letter, the third skips two letters."
+  },
+  {
+    "question": "10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;33&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "27.75",
+    "explanation": "The sequence -1, +2, *3, /4, and then it starts all over. So, we have again -1, +2, and the final answer is *3"
+  },
+  {
+    "question": "2/3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1/6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5/6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1/12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;53/60&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1/20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "127/140",
+    "explanation": "Look at the difference between each number and reduce the fractions. The changes are: -1/2, +2/3, -3/4, +4/5, -5/6, so the  question mark should be 1/20 + 6/7, or 7/140 + 120/140."
+  },
+  {
+    "question": "3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2^2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60/12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "6",
+    "explanation": "The 3 occurs once, the 4 occurs twice, the 5 occurs three times, so next is the 6. The first time, the number is always written normally."
+  },
+  {
+    "question": "5/7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7/7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7/9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9/9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9/11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "11/11",
+    "explanation": "The pattern for numerators is +2, 0, +2, 0 and for the denominators is 0, +2, 0, +2."
+  },
+  {
+    "question": "4/3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;123&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "276",
+    "explanation": "The first two numbers form the base of this sequence. From position n >= 3 onwards, we have (n-1) + 3 * (n-2)"
+  },
+  {
+    "question": "64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;128&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;138&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34 1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;69&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;79&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "19 3/4",
+    "explanation": "The sequence is as follows: *2, +10, /4, *2, +10 and then we should do another /4."
+  },
+  {
+    "question": "37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;53&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;71&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;79&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "89",
+    "explanation": "This sequence starts at a prime number, skips the next prime number and continues with the next prime number: it repeats this pattern."
+  },
+  {
+    "question": "5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;33&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;39&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;117&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;123&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "369",
+    "explanation": "The sequence has a fixed increment and multiplication after each other."
+  },
+  {
+    "question": "14^20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15^19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16^18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17^17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "18^16",
+    "explanation": "In the base, the increments are +1 +2 +3 +4, in the power it is -1 -2 -3 -4."
+  },
+  {
+    "question": "3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "24",
+    "explanation": "There are two series: the first-, third-, fifth number, and the second-, fourth, sixth number. Both series have a fixed increment."
+  },
+  {
+    "question": "150&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "3",
+    "explanation": "The sequence changes by /3, /2, -1, /3, /2 and finally -1"
+  },
+  {
+    "question": "7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;55&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;77&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "103",
+    "explanation": "Write down all the differences between the numbers. There is a constant increase of 4 in these differences."
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "49",
+    "explanation": "The step sizes are prime numbers, 2 3 5 7 11, the next step size is 13."
+  },
+  {
+    "question": "15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "12",
+    "explanation": "There are 2 sequences here. The first, third, fifth and seventh number have a changes of +5, -4, +3, and the other numbers have the changes -7, +8, and the change to the question mark should be the sixth number minus 9."
+  },
+  {
+    "question": "9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;97&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "answer": "157",
+    "explanation": "This is a Fibonacci sequence: x1 and x2 are the base. Next, x3 = x1 + x2, x4 = x2 + x3, etc."
+  },
+  {
+    "question": "76&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;152&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;162&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;40 1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;91&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "182",
+      "101",
+      "22 1/4",
+      "22 3/4",
+      "172"
+    ],
+    "answer": "22 3/4",
+    "explanation": "The sequence is as follows: *2, +10, /4, *2, +10 and then we should do another /4.",
+    "type": "special"
+  },
+  {
+    "question": "7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;59&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "235",
+      "116",
+      "124",
+      "184",
+      "176"
+    ],
+    "answer": "176",
+    "explanation": "Do not get distracted by the noise, only look at the numbers at uneven positions. There, we have that each next number is * 3 - 1",
+    "type": "special"
+  },
+  {
+    "question": "10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;33&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "37",
+      "27.75",
+      "16.5",
+      "24.75",
+      "18.5"
+    ],
+    "answer": "27.75",
+    "explanation": "The sequence -1, +2, *3, /4, and then it starts all over. So, we have again -1, +2, and the final answer is *3",
+    "type": "normal"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;44&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "74",
+      "64",
+      "88",
+      "96",
+      "76"
+    ],
+    "answer": "76",
+    "explanation": "The even numbers at position n are the sum of (n-1) and (n-3). The uneven numbers at position n are the sum of (n-1) and (n-2).",
+    "type": "normal"
+  },
+  {
+    "question": "70&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;63&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;54&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "40",
+      "5",
+      "42",
+      "68",
+      "37"
+    ],
+    "answer": "40",
+    "explanation": "The first number minus the second number is the third number. The third number minus the fourth number is the fifth number. The fifth number minus the sixth number is the question mark.",
+    "type": "normal"
+  },
+  {
+    "question": "37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;53&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;71&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;79&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "94",
+      "89",
+      "97",
+      "83",
+      "84"
+    ],
+    "answer": "89",
+    "explanation": "This sequence starts at a prime number, skips the next prime number and continues with the next prime number: it repeats this pattern.",
+    "type": "normal"
+  },
+  {
+    "question": "16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "18",
+      "14",
+      "32",
+      "15",
+      "16"
+    ],
+    "answer": "14",
+    "explanation": "There are 2 sequences here. The first, third, fifth and seventh number have a changes of +5, -4, +3, and the other numbers have the changes -7, +8, and the change to the question mark should be the sixth number minus 9.",
+    "type": "normal"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "50",
+      "54",
+      "49",
+      "53",
+      "57"
+    ],
+    "answer": "49",
+    "explanation": "The step sizes are prime numbers, 2 3 5 7 11, the next step size is 13.",
+    "type": "normal"
+  },
+  {
+    "question": "1/3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "139",
+      "128",
+      "89",
+      "192",
+      "102"
+    ],
+    "answer": "139",
+    "explanation": "The first two numbers form the base of this sequence. From position n >= 3 onwards, we have (n-1) + 3 * (n-2)",
+    "type": "special"
+  },
+  {
+    "question": "13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;47&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;147&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "270",
+      "243",
+      "228",
+      "275",
+      "294"
+    ],
+    "answer": "275",
+    "explanation": "This is a tribonacci sequence. After the third number, the next number is always the sum of the previous three numbers.",
+    "type": "normal"
+  },
+  {
+    "question": "6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;126&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;132&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "138",
+      "376",
+      "394",
+      "396",
+      "126"
+    ],
+    "answer": "396",
+    "explanation": "The sequence has a fixed increment and multiplication after each other.",
+    "type": "normal"
+  },
+  {
+    "question": "4/7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6/7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6/9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8/9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8/11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "10/13",
+      "9/11",
+      "10/11",
+      "12/13",
+      "8/13"
+    ],
+    "answer": "10/11",
+    "explanation": "The pattern for numerators is +2, 0, +2, 0 and for the denominators is 0, +2, 0, +2.",
+    "type": "special"
+  },
+  {
+    "question": "4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30 1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;74&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;178 1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "431",
+      "252.5",
+      "413",
+      "421",
+      "430"
+    ],
+    "answer": "431",
+    "explanation": "The first two numbers form the base of this sequence. The third number is twice the second number plus the first number. The fourth number is twice the third number plus the second number, etc.",
+    "type": "special"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;28&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "56",
+      "55",
+      "62",
+      "68",
+      "49"
+    ],
+    "answer": "56",
+    "explanation": "There are 2 sequences here. The first, third, fifth and seventh number have a changes of +5, +8, +13 (can be a form of many sequences: a Fibonacci sequence, prime increments, etc), and the other numbers multiply by 2, so the question mark should be the sixth number times 2.",
+    "type": "normal"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;158&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;433&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "1422",
+      "1208",
+      "1188",
+      "1252",
+      "1226"
+    ],
+    "answer": "1226",
+    "explanation": "The sequence becomes clear if you look at the increments: +5, +13, +35, +97 and +275. In these increments, there is a sequence where the next increment is (*3-2), (*3-4), (*3-8), (*3-16). The *3 is stable, but the -x is doubling each time. So, from the sixth number to the question mark, the increment is equal to 275 * 3 - 32.",
+    "type": "normal"
+  },
+  {
+    "question": "85&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;73&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;65&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "60",
+      "11",
+      "57",
+      "14",
+      "53"
+    ],
+    "answer": "60",
+    "explanation": "The first number minus the second number is the third number. The third number minus the fourth number is the fifth number. The fifth number minus the sixth number is the question mark.",
+    "type": "normal"
+  },
+  {
+    "question": "366&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;122&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "11",
+      "10",
+      "8",
+      "9",
+      "15"
+    ],
+    "answer": "9",
+    "explanation": "The sequence changes by /3, /2, -1, /3, /2 and finally -1",
+    "type": "normal"
+  },
+  {
+    "question": "3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;47&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;56&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "112",
+      "69",
+      "71",
+      "141",
+      "103"
+    ],
+    "answer": "69",
+    "explanation": "There are two series: the first-, third-, fifth number, and the second-, fourth, sixth number. Both series have a fixed increment.",
+    "type": "normal"
+  },
+  {
+    "question": "5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10/4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22/8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;41&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34/12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "57",
+      "59",
+      "55",
+      "53",
+      "61"
+    ],
+    "answer": "59",
+    "explanation": "This one is tricky at first sight, but is very easy: there are 2 sequences. One is the normal numbers, the other is the fractions. The numerators have a fixed increment, the denumerators have a fixed increment, and the round numbers have a fixed increment as well.",
+    "type": "special"
+  },
+  {
+    "question": "11^21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12^20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13^19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14^18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "16^18",
+      "9^18",
+      "15^17",
+      "14^17",
+      "13^19"
+    ],
+    "answer": "15^17",
+    "explanation": "In the base, the increments are +1 +2 +3 +4, in the power it is -1 -2 -3 -4.",
+    "type": "special"
+  },
+  {
+    "question": "20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;?",
+    "options": [
+      "8",
+      "57",
+      "41",
+      "-23",
+      "10"
+    ],
+    "answer": "41",
+    "explanation": "- 1 + 2 - 4 + 8 - 16 + 32, in other words, the increment doubles each time and the sign switches from positive/negative.",
+    "type": "normal"
+  },
+  {
+    "question": "5/3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;41&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;92&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "256",
+      "133",
+      "184",
+      "215",
+      "276"
+    ],
+    "answer": "215",
+    "explanation": "",
+    "type": "The first two numbers form the base of this sequence. From position n >= 3 onwards, we have (n-1) + 3 * (n-2)"
+  },
+  {
+    "question": "1/9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3/9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3/11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5/11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5/13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "9/15",
+      "6/13",
+      "5/15",
+      "7/15",
+      "7/13"
+    ],
+    "answer": "7/13",
+    "explanation": "",
+    "type": "The pattern for numerators is +2, 0, +2, 0 and for the denominators is 0, +2, 0, +2."
+  },
+  {
+    "question": "294&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;98&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;48&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "6",
+      "2",
+      "7",
+      "5",
+      "4"
+    ],
+    "answer": "7",
+    "explanation": "",
+    "type": "The sequence changes by /3, /2, -1, /3, /2 and finally -1"
+  },
+  {
+    "question": "12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8 1/2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;27&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "54",
+      "6 3/4",
+      "6 1/4",
+      "37",
+      "43"
+    ],
+    "answer": "6 3/4",
+    "explanation": "",
+    "type": "The sequence is as follows: *2, +10, /4, *2, +10 and then we should do another /4."
+  },
+  {
+    "question": "17&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;27&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "59",
+      "-3",
+      "-37",
+      "-13",
+      "-7"
+    ],
+    "answer": "59",
+    "explanation": "",
+    "type": "- 2 + 4 - 8 + 16 - 32, in other words, the increment doubles each time and the sign switches from positive/negative."
+  },
+  {
+    "question": "10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "30",
+      "28",
+      "27",
+      "31",
+      "29"
+    ],
+    "answer": "28",
+    "explanation": "",
+    "type": "There are two series: the first-, third-, fifth number, and the second-, fourth, sixth number. Both series have a fixed increment."
+  },
+  {
+    "question": "The 7th letter in the sequence GRTGGR- is?",
+    "options": [
+      "Q",
+      "T",
+      "R",
+      "S",
+      "G"
+    ],
+    "answer": "R",
+    "explanation": "",
+    "type": "First, all letters occur one time. Next, all letters occur twice, so it's R"
+  },
+  {
+    "question": "13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "13.5",
+      "10.5",
+      "2.875",
+      "34.5",
+      "46"
+    ],
+    "answer": "34.5",
+    "explanation": "",
+    "type": "The sequence -1, +2, *3, /4, and then it starts all over. So, we have again -1, +2, and the final answer is *3"
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;44&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "64",
+      "36",
+      "76",
+      "52",
+      "96"
+    ],
+    "answer": "76",
+    "explanation": "",
+    "type": "The even numbers at position n are the sum of (n-1) and (n-3). The uneven numbers at position n are the sum of (n-1) and (n-2)."
+  },
+  {
+    "question": "15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;33&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;48&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;67&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;90&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "94",
+      "117",
+      "98",
+      "89",
+      "91"
+    ],
+    "answer": "117",
+    "explanation": "",
+    "type": "Write down all the differences between the numbers. There is a constant increase of 4 in these differences."
+  },
+  {
+    "question": "15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "20",
+      "-28",
+      "-12",
+      "36",
+      "28"
+    ],
+    "answer": "36",
+    "explanation": "",
+    "type": "- 1 + 2 - 4 + 8 - 16 + 32, in other words, the increment doubles each time and the sign switches from positive/negative."
+  },
+  {
+    "question": "3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;72&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "427",
+      "489",
+      "6551",
+      "6561",
+      "6546"
+    ],
+    "answer": "6561",
+    "explanation": "",
+    "type": "The first two numbers form the base. Every odd number is squared. Every even number is multiplied by 6."
+  },
+  {
+    "question": "79&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;70&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;59&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "39",
+      "51",
+      "45",
+      "43",
+      "47"
+    ],
+    "answer": "43",
+    "explanation": "",
+    "type": "The first number minus the second number is the third number. The third number minus the fourth number is the fifth number. The fifth number minus the sixth number is the question mark."
+  },
+  {
+    "question": "7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;29&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;",
+    "options": [
+      "53, 61, 73",
+      "59, 61, 71",
+      "53, 61, 71",
+      "59, 67, 73",
+      "47, 59, 61"
+    ],
+    "answer": "53, 61, 71",
+    "explanation": "",
+    "type": "This sequence starts at a prime number, skips the next prime number and continues with the next prime number: it repeats this pattern."
+  },
+  {
+    "question": "The 8th letter in the sequence AABCEHM- is?",
+    "options": [
+      "V",
+      "Q",
+      "O",
+      "W",
+      "U"
+    ],
+    "answer": "U",
+    "explanation": "",
+    "type": "Fibonanacci sequences by letter position."
+  },
+  {
+    "question": "6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;",
+    "options": [
+      "4, 6, 0",
+      "7, 9, 3",
+      "6, 8, 2",
+      "5, 7, 1",
+      "8, 10, 4"
+    ],
+    "answer": "6, 8, 2",
+    "explanation": "",
+    "type": "The first two numbers form the base. Next, each term is calculated as x(n) = x(n-1) - x(n-2)."
+  },
+  {
+    "question": "81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;67&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;57&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "56",
+      "50",
+      "54",
+      "58",
+      "52"
+    ],
+    "answer": "50",
+    "explanation": "",
+    "type": "The first number minus the second number is the third number. The third number minus the fourth number is the fifth number. The fifth number minus the sixth number is the question mark."
+  },
+  {
+    "question": "6^21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7^20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8^19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9^18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "4^18",
+      "11^18",
+      "9^17",
+      "8^19",
+      "10^17"
+    ],
+    "answer": "10^17",
+    "explanation": "",
+    "type": "In the base, the increments are +1 +2 +3 +4, in the power it is -1 -2 -3 -4."
+  },
+  {
+    "question": "11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;27&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "-45",
+      "-40",
+      "-81",
+      "3",
+      "27"
+    ],
+    "answer": "-45",
+    "explanation": "",
+    "type": "There are two constants that determine the changes. From the first number, the increment is -12. Next, the number is multiplied by -3. Then again -12 is added, and the next number is multiplied by -3. And so forth."
+  },
+  {
+    "question": "9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;15&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;66&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;264&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;270&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "1084",
+      "1080",
+      "1088",
+      "276",
+      "1350"
+    ],
+    "answer": "1080",
+    "explanation": "",
+    "type": "The sequence has a fixed increment and multiplication after each other."
+  },
+  {
+    "question": "The 8th letter in the sequence BCEGKMQ- is?",
+    "options": [
+      "R",
+      "V",
+      "S",
+      "T",
+      "U"
+    ],
+    "answer": "S",
+    "explanation": "",
+    "type": "These letters are all in prime number order."
+  },
+  {
+    "question": "8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "68",
+      "66",
+      "64",
+      "53",
+      "55"
+    ],
+    "answer": "64",
+    "explanation": "",
+    "type": "There are 2 sequences here. The first, third, fifth and seventh number have a changes of +5, +8, +13 (can be a form of many sequences: a Fibonacci sequence, prime increments, etc), and the other numbers multiply by 2, so the question mark should be the sixth number times 2."
+  },
+  {
+    "question": "20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;",
+    "options": [
+      "62, -66, 190",
+      "0, 2, 4",
+      "62, 70, 46",
+      "62, 60, 58",
+      "0, 6, 4"
+    ],
+    "answer": "62, -66, 190",
+    "explanation": "",
+    "type": "-2, +4, -8, +16, -32, +64, ... The increment doubles each time, and the sign alternates."
+  },
+  {
+    "question": "13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;29&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;53&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "73",
+      "67",
+      "71",
+      "61",
+      "59"
+    ],
+    "answer": "61",
+    "explanation": "",
+    "type": "This sequence starts at a prime number, skips the next prime number and continues with the next prime number: it repeats this pattern."
+  },
+  {
+    "question": "9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "50",
+      "54",
+      "56",
+      "53",
+      "55"
+    ],
+    "answer": "50",
+    "explanation": "",
+    "type": "The step sizes are prime numbers, 2 3 5 7 11, the next step size is 13."
+  },
+  {
+    "question": "6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;26&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;46&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;84&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "166",
+      "161",
+      "142",
+      "130",
+      "156"
+    ],
+    "answer": "156",
+    "explanation": "",
+    "type": "This is a tribonacci sequence. After the third number, the next number is always the sum of the previous three numbers."
+  },
+  {
+    "question": "21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-21&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "21",
+      "20",
+      "24",
+      "23",
+      "22"
+    ],
+    "answer": "21",
+    "explanation": "",
+    "type": "The first two numbers form the base. Next, we have x3 = x2 - x1, x4 = x3 - x2, x5 = x4 - x3, etc."
+  },
+  {
+    "question": "1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;64/5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;125/8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;216/13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___",
+    "options": [
+      "343/17",
+      "512/17",
+      "343/21",
+      "512/19",
+      "512/21"
+    ],
+    "answer": "343/21",
+    "explanation": "",
+    "type": "The numerators are the cubed values of the sequence 1, 2, 3, 4, etc, so 1, 8, 27, 64, 125, etc. The denominators are a Fibonacci sequence."
+  }
+]

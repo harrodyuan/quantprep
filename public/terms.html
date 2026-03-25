@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - QuantPrep</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@0.344.0"></script>
+    <style>
+        .legal-page {
+            min-height: 100vh;
+            background: var(--bg-body);
+        }
+        .legal-header {
+            background: var(--bg-surface);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .legal-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+        .legal-logo .highlight {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .legal-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .legal-content h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+        .legal-content .updated {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            margin-bottom: 2rem;
+        }
+        .legal-content h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+        .legal-content p, .legal-content li {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 1rem;
+            font-size: 0.9375rem;
+        }
+        .legal-content ul {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="legal-page">
+        <header class="legal-header">
+            <a href="/" class="legal-logo">
+                <i data-lucide="bar-chart-2"></i>
+                <span>Quant<span class="highlight">Prep</span></span>
+            </a>
+            <a href="/" style="color:var(--text-secondary);text-decoration:none;font-size:0.9375rem;">← Back</a>
+        </header>
+        <div class="legal-content">
+            <h1>Terms of Service</h1>
+            <p class="updated">Last updated: March 2026</p>
+
+            <h2>1. Acceptance of Terms</h2>
+            <p>By accessing or using QuantPrep ("the Service"), you agree to be bound by these Terms of Service. If you do not agree, do not use the Service.</p>
+
+            <h2>2. Description of Service</h2>
+            <p>QuantPrep provides an online study guide for quantitative trading interview preparation, including brainteasers, mental math drills, and related educational content.</p>
+
+            <h2>3. User Accounts</h2>
+            <p>You are responsible for maintaining the confidentiality of your account credentials. You must provide accurate information when creating an account. You are responsible for all activity under your account.</p>
+
+            <h2>4. Subscriptions and Payments</h2>
+            <ul>
+                <li>Free accounts have limited access to content.</li>
+                <li>Premium subscriptions are billed monthly or yearly via Stripe.</li>
+                <li>You may cancel your subscription at any time from your account settings.</li>
+                <li>Refunds are available within 7 days of purchase per our money-back guarantee.</li>
+            </ul>
+
+            <h2>5. Intellectual Property</h2>
+            <p>All content on QuantPrep, including questions, solutions, and design, is the property of QuantPrep or its licensors. You may not reproduce, distribute, or create derivative works without written permission.</p>
+
+            <h2>6. Acceptable Use</h2>
+            <p>You agree not to:</p>
+            <ul>
+                <li>Share your account with others or use automated tools to scrape content.</li>
+                <li>Attempt to reverse-engineer, hack, or disrupt the Service.</li>
+                <li>Use the Service for any unlawful purpose.</li>
+            </ul>
+
+            <h2>7. Disclaimer</h2>
+            <p>The Service is provided "as is" without warranties of any kind. We do not guarantee that using QuantPrep will result in a job offer or specific interview outcomes.</p>
+
+            <h2>8. Limitation of Liability</h2>
+            <p>To the maximum extent permitted by law, QuantPrep shall not be liable for any indirect, incidental, or consequential damages arising from your use of the Service.</p>
+
+            <h2>9. Changes to Terms</h2>
+            <p>We may update these terms from time to time. Continued use of the Service after changes constitutes acceptance of the new terms.</p>
+
+            <h2>10. Contact</h2>
+            <p>For questions about these terms, contact us at <a href="mailto:support@quantprep.com" style="color:var(--primary);">support@quantprep.com</a>.</p>
+        </div>
+    </div>
+    <script>
+        lucide.createIcons();
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    </script>
+</body>
+</html>

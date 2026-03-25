@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Rope Around Earth",
+    "question": "A rope is tied around the circumference of the Earth very tightly, so that it is tightly taut along the surface of the Earth. Now suppose that you add 1 feet of length to this rope, so that it is a bit looser. How high above the surface of the Earth will this new rope be?",
+    "category": "Brain Teaser",
+    "source": "GitHub/mikinty",
+    "answer": "The rope will be about 1.9 inches (≈1/(2π) feet) above the surface. This is counterintuitive because adding just 1 foot to a rope around the entire Earth still creates measurable slack."
+  },
+  {
+    "title": "1000 Poisoned Bottles",
+    "question": "You have 1000 bottles of water, one of which is poisoned. You have a bunch of lab rats that you can use to test the water and try to figure out which bottle is poisoned. Unfortunately, since the poison takes 24 hours to activate, and you must figure out the results in 24 hrs, you must feed all your rats now, and then wait the next day to see the results. How many rats do you have to use to figure out which bottle of water is poisoned?",
+    "category": "Brain Teaser",
+    "source": "GitHub/mikinty",
+    "answer": "You need 10 rats. Use binary encoding: assign each bottle a 10-bit number (1-1000). Each rat drinks from bottles where its corresponding bit is 1. The pattern of dead/alive rats gives the poisoned bottle's binary number."
+  },
+  {
+    "title": "100 Strings in a Bag",
+    "question": "You have a bag of 100 strings. You reach in the bag, grab two ends of strings, and tie them in a loop. You keep on doing this until there are no ends left. How many loops do you expect to end up with on average?",
+    "category": "Brain Teaser",
+    "source": "GitHub/mikinty",
+    "answer": "Expected number of loops = H_100 ≈ 5.19 (harmonic series). Each time you pick an end, probability of completing a loop is 1/(2k-1) where k is remaining strings."
+  },
+  {
+    "title": "100 Prisoners and Boxes",
+    "question": "There are 100 prisoners. There are 100 boxes with random numbers from 1-100 in them, one each. Each prisoner has a chance to go in the room and try to find their number. If they do so, they will make it out alive. Otherwise, they are killed on the spot. The prisoners are allowed to plan a strategy before they go in, but surviving prisoners will not be able to tell the other prisoners what they have seen. What is the best strategy for going about saving as many prisoners as possible, and how many prisoners can you save?",
+    "category": "Brain Teaser",
+    "source": "GitHub/mikinty",
+    "answer": "Each prisoner starts at box with their number, then follows the chain (go to box indicated by number found). This succeeds unless there's a cycle longer than 50. Probability of all surviving ≈ 31%."
+  },
+  {
+    "title": "Critter on Number Line",
+    "question": "Suppose we have some critter on the number line. It has two starting params, x, which is some integer that represents where the critter starts at time t = 0, and y, which is how far, and in what direction the critter moves each δt = 1. So for example, if a critter has x=4, y=-1, the critter will have positions 4, 3, 2, 1, ... The question is, can we devise an algorithm to find where this critter is, eventually? NOTE: you do not know what x and y are.",
+    "category": "Brain Teaser",
+    "source": "GitHub/mikinty",
+    "answer": "Yes. Enumerate all possible (x, y) pairs. For each pair at time t, calculate where critter would be and check that position. Since integers are countable, you'll eventually find it."
+  },
+  {
+    "title": "Two Dice Sum Prime",
+    "question": "If I roll 2 dice, what is the probability that their sum is prime?",
+    "category": "Probability",
+    "source": "GitHub/mikinty",
+    "answer": "Prime sums possible: 2, 3, 5, 7, 11. Count ways: 2(1), 3(2), 5(4), 7(6), 11(2) = 15 ways out of 36. P = 15/36 = 5/12."
+  },
+  {
+    "title": "Full House Probability",
+    "question": "If I draw 5 random cards from a standard deck, what is the probability that I draw a full house combination?",
+    "category": "Probability",
+    "source": "GitHub/mikinty",
+    "answer": "P = (13 × C(4,3) × 12 × C(4,2)) / C(52,5) = (13 × 4 × 12 × 6) / 2,598,960 = 3744/2598960 ≈ 0.144%"
+  },
+  {
+    "title": "Tennis Recursion",
+    "question": "You and a friend are playing tennis, and are currently tied. You have a 1/3 chance of winning a point, and your friend has 2/3 chance of winning a point. It takes two points in a row to win the game. What is the probability that you win the game?",
+    "category": "Probability",
+    "source": "GitHub/mikinty",
+    "answer": "Let p = P(you win from tied). From tied: you can win 2 in a row (1/9), lose 2 in a row (4/9), or return to tied (4/9). So p = 1/9 + (4/9)×p. Solving: p = 1/5."
+  },
+  {
+    "title": "Dice Roll Card Draw Product",
+    "question": "Someone offers to pay you the product of a dice roll and the number value of a card drawn from a standard deck (A=1, 2-10, J=11, Q=12, K=13). How much should this person be charging for this game at least?",
+    "category": "Expected Value",
+    "source": "GitHub/mikinty",
+    "answer": "E[dice] = 3.5. E[card] = (1+2+...+13)/13 = 7. E[product] = E[dice] × E[card] = 3.5 × 7 = 24.5. Should charge at least $24.50."
+  },
+  {
+    "title": "Sum of Cards Market Making",
+    "question": "In a card game with N players, each receiving 2 cards and 5 cards face-down in center, you make markets on the sum of all cards (A=1...K=13). How do you evaluate the expected value and set your spread?",
+    "category": "Market Making",
+    "source": "GitHub/mikinty",
+    "answer": "EV = YOUR_HAND + KNOWN_CARDS + ((N-1)*2 + NUM_FACEDOWN)*(SUM_REMAINING)/NUM_UNKNOWN. Tighter spread if more confident; wider spread with less information. Use information advantage to trade aggressively."
+  }
+]

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <title>Login - QuantPrep</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@0.344.0"></script>
+    <style>
+        .auth-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--bg-body) 0%, #e0e7ff 100%);
+            padding: 1rem;
+        }
+        
+        .auth-card {
+            background: var(--bg-surface);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-xl);
+            width: 100%;
+            max-width: 420px;
+            padding: 2.5rem;
+        }
+        
+        .auth-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .auth-logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .auth-logo .highlight {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .auth-subtitle {
+            color: var(--text-secondary);
+            font-size: 0.9375rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+        
+        .form-label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            font-size: 0.9375rem;
+            background: var(--bg-surface);
+            color: var(--text-primary);
+            transition: all var(--transition-fast);
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px var(--primary-light);
+        }
+        
+        .form-input::placeholder {
+            color: var(--text-muted);
+        }
+        
+        .btn-auth {
+            width: 100%;
+            padding: 0.875rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+        
+        .btn-auth-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
+            color: white;
+            border: none;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+        }
+        
+        .btn-auth-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(59, 130, 246, 0.5);
+        }
+        
+        .btn-auth-primary:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .auth-divider {
+            display: flex;
+            align-items: center;
+            margin: 1.5rem 0;
+            color: var(--text-muted);
+            font-size: 0.8125rem;
+        }
+        
+        .auth-divider::before,
+        .auth-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+        
+        .auth-divider span {
+            padding: 0 1rem;
+        }
+        
+        .auth-footer {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+        
+        .auth-footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .auth-footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .error-message {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            color: #dc2626;
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-md);
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+            display: none;
+        }
+        
+        .error-message.show {
+            display: block;
+        }
+        
+        .success-message {
+            background: var(--success-light);
+            border: 1px solid #a7f3d0;
+            color: #059669;
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-md);
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+            display: none;
+        }
+        
+        .success-message.show {
+            display: block;
+        }
+        
+        .form-checkbox {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+        
+        .form-checkbox input {
+            width: 1rem;
+            height: 1rem;
+        }
+        
+        .forgot-link {
+            font-size: 0.8125rem;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+        
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        /* Dark mode */
+        [data-theme="dark"] .auth-container {
+            background: linear-gradient(135deg, var(--bg-body) 0%, #1e1b4b 100%);
+        }
+        
+        [data-theme="dark"] .error-message {
+            background: #450a0a;
+            border-color: #7f1d1d;
+            color: #fca5a5;
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="auth-logo">
+                    <i data-lucide="bar-chart-2"></i>
+                    <span>Quant<span class="highlight">Prep</span></span>
+                </div>
+                <p class="auth-subtitle">Welcome back! Sign in to continue.</p>
+            </div>
+            
+            <div id="error-message" class="error-message"></div>
+            <div id="success-message" class="success-message"></div>
+            
+            <form id="login-form">
+                <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input type="email" id="email" class="form-input" placeholder="you@example.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="password">Password</label>
+                    <input type="password" id="password" class="form-input" placeholder="••••••••" required>
+                </div>
+                
+                <div class="form-group form-row">
+                    <label class="form-checkbox">
+                        <input type="checkbox" id="remember">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-link" onclick="showForgotPassword(event)">Forgot password?</a>
+                </div>
+                
+                <button type="submit" class="btn-auth btn-auth-primary" id="submit-btn">
+                    Sign In
+                </button>
+            </form>
+            
+            <div class="auth-footer">
+                Don't have an account? <a href="/signup">Sign up for free</a>
+            </div>
+            
+            <div class="auth-divider"><span>or</span></div>
+            
+            <div class="auth-footer" style="margin-top: 0;">
+                <a href="/">← Back to QuantPrep</a>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        lucide.createIcons();
+        
+        // Check for saved theme
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        
+        // Check if already logged in
+        const token = localStorage.getItem('token');
+        if (token) {
+            window.location.href = '/';
+        }
+        
+        // Forgot password flow
+        function showForgotPassword(e) {
+            e.preventDefault();
+            const form = document.getElementById('login-form');
+            const errorEl = document.getElementById('error-message');
+            const successEl = document.getElementById('success-message');
+            errorEl.classList.remove('show');
+            successEl.classList.remove('show');
+            
+            form.innerHTML = `
+                <div class="form-group">
+                    <label class="form-label" for="reset-email">Enter your email address</label>
+                    <input type="email" id="reset-email" class="form-input" placeholder="you@example.com" required>
+                </div>
+                <button type="submit" class="btn-auth btn-auth-primary" id="reset-btn">Send Reset Link</button>
+                <div style="text-align:center;margin-top:1rem;">
+                    <a href="/login" style="color:var(--primary);text-decoration:none;font-size:0.875rem;">← Back to Sign In</a>
+                </div>
+            `;
+            document.querySelector('.auth-subtitle').textContent = 'Enter your email to reset your password.';
+            
+            form.addEventListener('submit', async (ev) => {
+                ev.preventDefault();
+                const email = document.getElementById('reset-email').value;
+                const btn = document.getElementById('reset-btn');
+                btn.disabled = true;
+                btn.textContent = 'Sending...';
+                
+                try {
+                    const response = await fetch('/api/auth/forgot-password', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ email })
+                    });
+                    const data = await response.json();
+                    
+                    if (data.resetToken) {
+                        // Dev mode: show reset form directly
+                        showResetForm(data.resetToken);
+                    } else {
+                        successEl.textContent = data.message || 'Check your email for a reset link.';
+                        successEl.classList.add('show');
+                        btn.disabled = false;
+                        btn.textContent = 'Send Reset Link';
+                    }
+                } catch (err) {
+                    errorEl.textContent = 'Failed to send reset request.';
+                    errorEl.classList.add('show');
+                    btn.disabled = false;
+                    btn.textContent = 'Send Reset Link';
+                }
+            });
+        }
+        
+        function showResetForm(resetToken) {
+            const form = document.getElementById('login-form');
+            const errorEl = document.getElementById('error-message');
+            const successEl = document.getElementById('success-message');
+            errorEl.classList.remove('show');
+            successEl.classList.remove('show');
+            
+            document.querySelector('.auth-subtitle').textContent = 'Enter your new password.';
+            form.innerHTML = `
+                <div class="form-group">
+                    <label class="form-label" for="new-password">New Password</label>
+                    <input type="password" id="new-password" class="form-input" placeholder="Min 8 characters" minlength="8" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" class="form-input" placeholder="Repeat password" minlength="8" required>
+                </div>
+                <button type="submit" class="btn-auth btn-auth-primary" id="reset-submit-btn">Reset Password</button>
+            `;
+            
+            form.addEventListener('submit', async (ev) => {
+                ev.preventDefault();
+                const newPassword = document.getElementById('new-password').value;
+                const confirmPassword = document.getElementById('confirm-password').value;
+                const btn = document.getElementById('reset-submit-btn');
+                
+                if (newPassword !== confirmPassword) {
+                    errorEl.textContent = 'Passwords do not match.';
+                    errorEl.classList.add('show');
+                    return;
+                }
+                
+                btn.disabled = true;
+                btn.textContent = 'Resetting...';
+                
+                try {
+                    const response = await fetch('/api/auth/reset-password', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ token: resetToken, newPassword })
+                    });
+                    const data = await response.json();
+                    
+                    if (!response.ok) throw new Error(data.error);
+                    
+                    successEl.textContent = 'Password reset! Redirecting to login...';
+                    successEl.classList.add('show');
+                    setTimeout(() => { window.location.href = '/login'; }, 2000);
+                } catch (err) {
+                    errorEl.textContent = err.message || 'Reset failed.';
+                    errorEl.classList.add('show');
+                    btn.disabled = false;
+                    btn.textContent = 'Reset Password';
+                }
+            });
+        }
+        
+        // Handle form submit
+        document.getElementById('login-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const submitBtn = document.getElementById('submit-btn');
+            const errorEl = document.getElementById('error-message');
+            const successEl = document.getElementById('success-message');
+            
+            // Reset messages
+            errorEl.classList.remove('show');
+            successEl.classList.remove('show');
+            
+            // Disable button
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Signing in...';
+            
+            try {
+                const response = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password })
+                });
+                
+                const data = await response.json();
+                
+                if (!response.ok) {
+                    throw new Error(data.error || 'Login failed');
+                }
+                
+                // Save token
+                localStorage.setItem('token', data.token);
+                localStorage.setItem('user', JSON.stringify(data.user));
+                
+                // Show success
+                successEl.textContent = 'Login successful! Redirecting...';
+                successEl.classList.add('show');
+                
+                // Redirect
+                setTimeout(() => {
+                    window.location.href = '/';
+                }, 1000);
+                
+            } catch (err) {
+                errorEl.textContent = err.message;
+                errorEl.classList.add('show');
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Sign In';
+            }
+        });
+    </script>
+</body>
+</html>

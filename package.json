@@ -1,0 +1,38 @@
+{
+  "name": "quantprep-study-guide",
+  "version": "2.0.0",
+  "description": "A bilingual (English/Chinese) quantitative interview study guide web application with user authentication and payments.",
+  "scripts": {
+    "test": "node tests/server.test.js",
+    "build": "node scripts/rebuild_data.js",
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "static": "python3 -m http.server 3000 --directory public"
+  },
+  "keywords": [
+    "quant",
+    "interview",
+    "brainteasers",
+    "study-guide",
+    "quantprep"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^9.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "puppeteer": "^24.34.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "stripe": "^14.14.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}

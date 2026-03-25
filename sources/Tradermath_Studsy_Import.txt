@@ -1,0 +1,1674 @@
+TRADERMATH & QUANT INTERVIEW COMPREHENSIVE STUDY GUIDE
+======================================================
+Prepared for upload to Studsy.ai
+
+TABLE OF CONTENTS
+-----------------
+1. REAL INTERVIEW QUESTIONS (Akuna, Flow Traders, Optiver)
+2. FERMI PROBLEMS (Estimation)
+3. MENTAL MATH PRACTICE SET (Speed & Accuracy)
+4. NUMBER SEQUENCES PRACTICE
+
+
+SECTION 1: REAL INTERVIEW QUESTIONS (From Recruiter/Test Data)
+=============================================================
+
+[A] AKUNA CAPITAL (Calculations & Sequences)
+--------------------------------------------
+1. Calculate: 0.88 + 4.56 = ?
+   (Note: No multiple choice. Practice adding decimals mentally.)
+   Answer: 5.44
+
+2. Calculate: 2,250 x 400 = ?
+   (Note: Watch the zeros. 2.25 * 4 = 9)
+   Answer: 900,000
+
+3. Calculate: 0.04 x (50 / 4) = ?
+   (Tip: 50/4 = 12.5. 12.5 * 0.04 is same as 12.5 * 4 / 100)
+   Answer: 0.5
+
+4. Sequence: 1, 4, 10, 20, 35, 56, 84, ?
+   (Pattern: +3, +6, +10, +15, +21, +28... The differences increase by 1, 2, 3, 4, 5, 6, 7.
+    Next difference is 28 + 8 = 36.
+    84 + 36 = 120)
+   Answer: 120
+
+5. Sequence: 1.333, 1.25, 1.2, 0.875, 0.8889
+   (Tip: Convert to fractions: 4/3, 5/4, 6/5, 7/8, 8/9.
+    Answer provided in search: 0.9)
+
+6. Sequence: 18, 225, 22, 13, 45, 16, 8, 9, 10, ?
+   (Pattern: Three interleaved sequences.
+    Answer: 3)
+
+[B] FLOW TRADERS (Mental Math Test)
+-----------------------------------
+Format: 60 questions in 6 minutes.
+Scoring: +1 Correct, -1 Incorrect, 0 Unanswered.
+
+Sample Questions types:
+1. 0.85 * 0.46
+2. 35% of 80
+3. 2/5 -> Decimal (0.4)
+4. 7/8 -> Decimal (0.875)
+5. 104 / 13 = ? (Answer: 8)
+
+[C] OPTIVER (80 in 8 Test)
+--------------------------
+Format: 80 questions in 8 minutes.
+Scoring: +1 Correct, -1 Incorrect.
+Strategies:
+- Skip hard questions immediately.
+- Do not guess if you are unsure (negative marking).
+- Focus on whole number operations first, then simple fractions.
+
+SECTION 2: FERMI PROBLEMS (Estimation)
+======================================
+(Use these for "Fermi Questions" section on Tradermath)
+
+1. Estimate the number of piano tuners in Chicago.
+   - Strategy: Population -> Households -> Pianos -> Tuning frequency -> Tuner capacity.
+2. How many ping pong balls fit in a Boeing 747?
+   - Strategy: Volume of 747 / Volume of ball * Packing efficiency (70%).
+3. How many gallons of gasoline does the US consume in a year?
+4. How many windows are in New York City?
+5. How many hairs are on a human head? (Approx 100,000)
+6. What is the daily revenue of a typical Starbucks in London?
+7. How many smartphones are sold in India each day?
+8. What is the total weight of all the ants on Earth?
+9. How many miles of road are there in the United States?
+10. How many slices of pizza are eaten in the US every second?
+
+SECTION 3: MENTAL MATH PRACTICE SET
+===================================
+(Speed Drill: Try to solve each in < 5 seconds)
+
+1. Calculate: 0.85 * 0.46
+2. Calculate: 0.93 * 0.27
+3. Calculate: 0.69 * 0.17
+4. Calculate: 0.17 * 0.23
+5. Calculate: 0.33 * 0.91
+6. Calculate: 0.65 * 0.62
+7. Calculate: 0.58 * 0.65
+8. Calculate: 0.12 * 0.43
+9. Calculate: 0.44 * 0.70
+10. Calculate: 0.85 * 0.16
+11. Calculate: 0.32 * 0.57
+12. Calculate: 0.26 * 0.48
+13. Calculate: 0.68 * 0.44
+14. Calculate: 0.92 * 0.16
+15. Calculate: 0.96 * 0.56
+16. Calculate: 0.17 * 0.71
+17. Calculate: 0.34 * 0.84
+18. Calculate: 0.53 * 0.60
+19. Calculate: 0.29 * 0.74
+20. Calculate: 0.86 * 0.88
+
+PERCENTAGES
+-----------
+21. 30% of 80  (= 24)
+22. 35% of 80  (= 28)
+23. 45% of 50  (= 22.5)
+24. 35% of 70  (= 24.5)
+25. 75% of 200 (= 150)
+26. 95% of 140 (= 133)
+27. 5% of 180  (= 9)
+28. 55% of 20  (= 11)
+29. 20% of 10  (= 2)
+30. 35% of 180 (= 63)
+
+FRACTIONS TO DECIMALS
+---------------------
+31. 8/16  (= 0.5)
+32. 17/20 (= 0.85)
+33. 29/40 (= 0.725)
+34. 2/25  (= 0.08)
+35. 30/40 (= 0.75)
+36. 2/5   (= 0.4)
+37. 49/50 (= 0.98)
+38. 10/25 (= 0.4)
+39. 1/40  (= 0.025)
+40. 22/50 (= 0.44)
+
+SECTION 4: NUMBER SEQUENCES
+===========================
+1. Find the next number: 7, 14, 21, 28, ?  (35)
+2. Find the next number: 100, 95, 90, 85, ? (80)
+3. Find the next number: 3, 6, 12, 24, ?   (48)
+4. Find the next number: 81, 27, 9, 3, ?   (1)
+5. Find the next number: 1, 4, 9, 16, ?    (25)
+6. Find the next number: 1, 8, 27, 64, ?   (125)
+7. Find the next number: 1, 1, 2, 3, 5, 8, ? (13)
+8. Find the next number: 2, 5, 11, 23, 47, ? (95)
+9. Find the next number: 50, 49, 47, 44, 40, ? (35)
+10. Find the next number: 2, 4, 12, 48, 240, ? (1440)
+
+SECTION 5: BRAINTEASERS
+=======================
+
+[Q1] Alternating Reds in a Two-Color Lineup
+----------------------------------------
+Category: Probability
+
+You have 5 red balls and 5 blue balls, identical within color. In how many distinct linear orderings of the 10 balls are no two red balls adjacent?
+
+Hints:
+- First fix an arrangement of the blue balls, then see how many 'gaps' are available for red balls.
+- If no two reds are adjacent, each red must occupy a different gap between/around the blues.
+- How many gaps are created by 5 blues in a line?
+
+Answer:
+Arrange the 5 blue balls first. Since they are identical, there is effectively only one layout:
+\[B\;B\;B\;B\;B\]This creates 6 gaps where red balls could be placed (before the first blue, between consecutive blues, and after the last blue):
+\[\_\,B\,\_\,B\,\_\,B\,\_\,B\,\_\,B\,\_\]To ensure that no two red balls are adjacent, at most one red ball can be placed in each gap.
+We must place 5 identical red balls into 5 of these 6 gaps.
+
+Therefore, the number of valid orderings is
+\[\binom{6}{5} = 6.\]
+
+[Source: https://www.tradermath.org/brainteasers/alternating-reds-in-a-two-color-lineup]
+========================================
+
+[Q2] Build a 3-Asset Portfolio
+----------------------------------------
+Category: Finance
+
+You are handed $1,000,000 in cash and must invest it immediately into a simple, diversified portfolio of exactly three liquid assets: (i) a 1-year risk-free Treasury yielding 4%, (ii) a broad equity index with expected return 9%, and (iii) an investment-grade bond fund with expected return 6%. You must choose fixed portfolio weights that sum to 100%.
+
+Brainteaser: Pick reasonable weights (justify briefly), compute the portfolio’s expected *dollar* return over one year, and show the full calculation. Then compute the portfolio’s expected *percentage* return. Assume returns are linear (no compounding within the year) and ignore taxes/fees.
+
+Hints:
+- Expected portfolio return is a weighted average of component expected returns.
+- Compute expected dollar return by multiplying each allocation by its expected return and summing.
+- Check that your weights sum to 1 (or 100%).
+
+Answer:
+One reasonable allocation (many are acceptable) is a balanced mix across risk-free, bonds, and equities. For example, choose weights
+\[w_f=0.20,\quad w_b=0.30,\quad w_e=0.50,\quad w_f+w_b+w_e=1.\]
+Expected returns: risk-free \(r_f=0.04\), bonds \(r_b=0.06\), equities \(r_e=0.09\).
+
+Step 1: Allocate dollars
+\[\$1{,}000{,}000\times 0.20=\$200{,}000\]\[\$1{,}000{,}000\times 0.30=\$300{,}000\]\[\$1{,}000{,}000\times 0.50=\$500{,}000\]
+Step 2: Compute expected dollar return of each sleeve
+\[\mathbb{E}[\Delta V_f]=200{,}000\times 0.04=8{,}000\]\[\mathbb{E}[\Delta V_b]=300{,}000\times 0.06=18{,}000\]\[\mathbb{E}[\Delta V_e]=500{,}000\times 0.09=45{,}000\]
+Step 3: Sum to get total expected dollar return
+\[\mathbb{E}[\Delta V]=8{,}000+18{,}000+45{,}000=71{,}000.\]
+So the expected portfolio value after one year is
+\[\mathbb{E}[V_1]=1{,}000{,}000+71{,}000=1{,}071{,}000.\]Step 4: Compute expected percentage return (weighted average)
+\[\mathbb{E}[R_p]=w_f r_f+w_b r_b+w_e r_e=0.20(0.04)+0.30(0.06)+0.50(0.09).\]\[\mathbb{E}[R_p]=0.008+0.018+0.045=0.071=7.1\%.\]
+Consistency check: \(7.1\%\times 1{,}000{,}000=71{,}000\), matching the dollar calculation.
+
+Note: Different weights lead to different expected returns; the key is correct use of weighted averages and clean arithmetic under time pressure.
+
+[Source: https://www.tradermath.org/brainteasers/build-a-3-asset-portfolio]
+========================================
+
+[Q3] 34 Cards, Same-Color Twins
+----------------------------------------
+Category: Probability
+
+A standard 52-card deck is dropped and thoroughly mixed on the floor. You randomly pick up 34 cards.
+
+Define a pair as the two cards with the same rank and the same color (e.g., \(2\heartsuit\) pairs with \(2\diamondsuit\); \(2\spadesuit\) pairs with \(2\clubsuit\)).
+
+What is the expected number of such pairs among the 34 cards you picked up?
+
+Hints:
+- Rephrase the deck as 26 disjoint color-pairs (13 red pairs + 13 black pairs).
+- Use linearity of expectation: sum probabilities that a given pair is fully included.
+- For one fixed 2-card pair, compute the probability both cards are in a uniform 34-card sample from 52.
+
+Answer:
+Think of the deck as \( 26 \) disjoint two-card groups (one group per rank-color). Let \( I_j \) indicate whether pair \( j \) is fully contained in your draw. Then the number of complete pairs is \( X = \sum_{j=1}^{26} I_j \), so by linearity of expectation
+\[ \mathbb{E}[X] = \sum_{j=1}^{26} \mathbb{E}[I_j] = 26 \, \mathbb{P}(\text{a fixed pair is selected}) \]
+For a fixed pair, the probability both cards are in a uniformly random subset of size 34 is
+\[ \mathbb{P}(\text{both}) = \frac{\binom{50}{32}}{\binom{52}{34}} = \frac{34 \cdot 33}{52 \cdot 51} \]
+Therefore
+\[ \mathbb{E}[X] = 26 \cdot \frac{34 \cdot 33}{52 \cdot 51} = \frac{34 \cdot 33}{2 \cdot 51} = 11 \]
+Thus the expected number of same-rank same-color pairs in the 34-card selection is \( 11 \).
+
+[Source: https://www.tradermath.org/brainteasers/34-cards-same-color-twins]
+========================================
+
+[Q4] A Sliver of Area: Sum vs. Radius in the Unit Square
+----------------------------------------
+Category: Probability
+
+Let \(X\) and \(Y\) be independent and uniformly distributed on \([-1,1]\). Think of the random point \((X,Y)\) landing uniformly in the square \([-1,1]^2\). What is the probability \(p\) that both conditions hold simultaneously: \(X+Y > 1\) and \(X^2+Y^2 > 1\)?
+
+Hints:
+- Translate the probability into an area inside the square \([-1,1]^2\).
+- The region \(X^2+Y^2>1\) is the part of the square outside the unit circle centered at the origin.
+- Compute the area of \(X+Y\ge 1\) inside the square (it is a right triangle), then intersect it with the quarter-circle in the first quadrant.
+
+Answer:
+Because \((X,Y)\) is uniform on \([-1,1]^2\), \(p\) equals the area of the set \(\{(x,y)\in[-1,1]^2: x+y > 1, x^2+y^2 > 1\}\) divided by the square's area \(4\).
+
+Step 1: Start from the area outside the unit circle.
+
+Within \([-1,1]^2\), the unit disk \(x^2+y^2\le 1\) has area \(\pi\) (it fits entirely inside the square). Hence the area outside the disk but inside the square is
+\[A_{\text{outside}}=4-\pi.\]
+
+Step 2: Subtract the portion violating \(x+y<1\), i.e., where \(x+y\ge 1\).
+
+Inside the square, the region \(x+y\ge 1\) is a right triangle in the top-right corner with vertices \((1,0),(0,1),(1,1)\), so
+\[A_{\triangle}=\frac{1}{2}.\]
+But we only want to subtract the part of this triangle that is also outside the unit disk (since \(A_{\text{outside}}\) counts everything outside the disk). So compute the intersection of the triangle with the disk.
+
+In the first quadrant, the disk is \(x^2+y^2\le 1\). The line \(x+y=1\) meets the disk at \((1,0)\) and \((0,1)\). The part of the disk with \(x+y\ge 1\) is the circular segment above the chord connecting those points. Its area equals sector minus triangle:
+- The sector is a quarter circle: \(A_{\text{sector}}=\frac{\pi}{4}.\)
+- The triangle formed by the radii to \((1,0)\) and \((0,1)\) has area \(A_{\text{rad-tri}}=\frac{1}{2}.\)
+Thus the disk area within \(x+y\ge 1\) is
+\[A_{\text{disk}\cap\triangle}=\frac{\pi}{4}-\frac{1}{2}.\]
+Therefore, the triangle area outside the disk is
+\[A_{\triangle\cap\text{outside}}=A_{\triangle}-A_{\text{disk}\cap\triangle}=\frac{1}{2}-\left(\frac{\pi}{4}-\frac{1}{2}\right)=1-\frac{\pi}{4}.\]
+
+Step 3: Desired area and probability.
+
+Desired area is
+\[A=A_{\text{outside}}-A_{\triangle\cap\text{outside}}=(4-\pi)-\left(1-\frac{\pi}{4}\right)=3-\frac{3\pi}{4}.\]
+Divide by 4:
+\[p=\frac{A}{4}=\frac{3-\frac{3\pi}{4}}{4}=\frac{3}{16}(4-\pi).\]
+Numerically, \(p\approx \frac{3}{16}(0.8584)\approx 0.1609\).
+
+[Source: https://www.tradermath.org/brainteasers/a-sliver-of-area-sum-vs-radius-in-the-unit-square]
+========================================
+
+[Q5] Bayesian Fake-News Detection from Likes
+----------------------------------------
+Category: Probability
+
+A social platform labels each story as either Fake (F) or Real (R). You are told:
+- \(P(F)=0.30\) and \(P(R)=0.70\).
+- A fake story gets at least 100 likes with probability \(P(L\mid F)=0.80\).
+- A real story gets at least 100 likes with probability \(P(L\mid R)=0.08\).
+
+You observe a story with at least 100 likes (event \(L\)). What is \(P(F\mid L)\)? Express the answer as a fraction in simplest form.
+
+Hints:
+- Use Bayes' rule: \(P(F\mid L)=\frac{P(L\mid F)P(F)}{P(L)}\).
+- Compute \(P(L)\) using the law of total probability over \(F\) and \(R\).
+- Convert decimals to fractions early to simplify the final result.
+
+Answer:
+Let \(F\) be the event “story is fake,” \(R\) be “story is real,” and \(L\) be “story has at least 100 likes.”
+
+By Bayes’ theorem,
+\[P(F\mid L)=\frac{P(L\mid F)P(F)}{P(L)}.\]
+Compute \(P(L)\) via total probability:
+\[P(L)=P(L\mid F)P(F)+P(L\mid R)P(R).\]
+Plug in values:
+\[P(L)=0.80\cdot 0.30+0.08\cdot 0.70=0.24+0.056=0.296.\]
+Now
+\[P(F\mid L)=\frac{0.80\cdot 0.30}{0.296}=\frac{0.24}{0.296}.\]
+Convert to fractions: \(0.24=\frac{24}{100}=\frac{6}{25}\) and \(0.296=\frac{296}{1000}=\frac{37}{125}\). Hence
+\[P(F\mid L)=\frac{\frac{6}{25}}{\frac{37}{125}}=\frac{6}{25}\cdot\frac{125}{37}=\frac{30}{37}.\]
+
+Therefore, the probability the story is fake given at least 100 likes is \(\frac{30}{37}\).
+
+[Source: https://www.tradermath.org/brainteasers/bayesian-fake-news-detection-from-likes]
+========================================
+
+[Q6] Choosing the Best Bet in a 5‑Horse Race
+----------------------------------------
+Category: Probability
+
+A fair 5‑horse race (all finish orders equally likely) pays you $1000 if your prediction is exactly correct for the bet you chose; otherwise you get $0. Up front you pay an entry fee.
+
+You may choose exactly one strategy:
+- William: predict the exact finishing order of all 5 horses; fee $10
+- Jack: predict the exact order of the top 4 finishers; fee $20
+- Alex: predict the exact order of the top 3 finishers; fee $30
+- Jane: predict the exact order of the top 2 finishers; fee $60
+- Yannick: don’t play; fee $10 (you pay $10 and win nothing)
+
+Assuming you are risk‑neutral and want to maximize expected profit, which strategy should you pick?
+
+Hints:
+- Count how many equally likely outcomes there are in a 5‑horse race, and how many outcomes make each strategy win.
+- Expected profit is \(1000\times\Pr(\text{win})-\text{fee}\).
+- For “top \(k\) in exact order,” you need the first \(k\) positions correct; the remaining horses can finish in any order.
+
+Answer:
+Assume every full finishing order is equally likely. The sample space size is \(5!=120\).
+
+For each strategy, compute \(\Pr(\text{win})\) and expected profit \(\mathbb{E}[\pi]=1000\Pr(\text{win})-\text{fee}\).
+
+William (exact order of all 5):
+\[\Pr(\text{win})=\frac{1}{5!}=\frac{1}{120}\]
+\[\mathbb{E}[\pi]=1000\cdot\frac{1}{120}-10=\frac{1000}{120}-10\approx 8.33-10=-1.67\]
+
+Jack (top 4 in exact order):
+If the top 4 are correct in order, the 5th horse is automatically the remaining one, so this is equivalent to guessing the full order.
+\[\Pr(\text{win})=\frac{1}{120}\]\[\mathbb{E}[\pi]=1000\cdot\frac{1}{120}-20\approx 8.33-20=-11.67\]
+Alex (top 3 in exact order):
+Fixing the top 3 in order leaves \(2\) horses whose relative order can be anything (\(2!\) possibilities). Favorable full orders: \(2!\).
+\[\Pr(\text{win})=\frac{2!}{5!}=\frac{2}{120}=\frac{1}{60}\]
+\[\mathbb{E}[\pi]=1000\cdot\frac{1}{60}-30\approx 16.67-30=-13.33\]
+Jane (top 2 in exact order):
+Fixing the top 2 in order leaves \(3\) horses whose order can be anything (\(3!\) possibilities). Favorable full orders: \(3!\).
+\[\Pr(\text{win})=\frac{3!}{5!}=\frac{6}{120}=\frac{1}{20}\]\[\mathbb{E}[\pi]=1000\cdot\frac{1}{20}-60=50-60=-10\]
+Yannick (don’t play): you pay \$10 and can’t win.
+\[\mathbb{E}[\pi]=-10\]
+Comparing expected profits:
+- William: \(-1.67\)
+- Jack: \(-11.67\)
+- Alex: \(-13.33\)
+- Jane: \(-10\)
+- Yannick: \(-10\)
+
+The maximum is William’s \(-1.67\). So, pick William (predict the exact order of all 5)—it has the highest expected profit (least negative).
+
+[Source: https://www.tradermath.org/brainteasers/choosing-the-best-bet-in-a-5-horse-race]
+========================================
+
+[Q7] Even Pairs to 1000
+----------------------------------------
+Category: Math
+
+You are asked to compute, without a calculator, the sum of all even integers from \(1\) to \(1000\). Find \(2+4+\cdots+1000\) as quickly as possible.
+
+Hints:
+- How many even numbers are there between \(1\) and \(1000\)?
+- Try pairing the smallest and largest even numbers.
+- Each pair might sum to the same constant.
+
+Answer:
+The even numbers are \(2,4,\dots,1000\), an arithmetic sequence with \(500\) terms.
+
+Pair the first and last, second and second-to-last, etc.: \((2+1000),(4+998),\dots\). Each pair sums to \(1002\).
+
+There are \(500/2=250\) such pairs, so the total is \[250\cdot 1002=250500\].
+
+[Source: https://www.tradermath.org/brainteasers/even-pairs-to-1000]
+========================================
+
+[Q8] Cupcake Bayesian Payout
+----------------------------------------
+Category: Probability
+
+Ten cupcakes are visually indistinguishable and each is either lemon (L) or vanilla (V). You are told that the true composition is equally likely to be either (1 L, 9 V) or (9 L, 1 V).
+
+You may eat as many cupcakes as you want, one by one, observing only the flavors you ate. After you stop, you must guess a flavor (L or V). You then receive $1 for each remaining cupcake of the flavor you guessed (e.g., if you guess V and there are 7 vanilla cupcakes left, you win $7).
+
+What is the maximum expected payout under optimal play, and what strategy achieves it?
+
+Hints:
+- After eating one cupcake, your posterior strongly favors one of the two compositions—quantify it with Bayes’ rule.
+- Remember the payout depends on how many cupcakes of the guessed flavor remain, so eating more can reduce winnings even if it increases confidence.
+- Because the world is either 9–1 or 1–9, once you observe enough evidence, additional samples add little information but still cost expected dollars. Try analyzing stopping after 0, 1, 2, or 3 cupcakes.
+
+Answer:
+Let the two equally likely states be:
+- \(S_V\): \(9V,1L\)
+- \(S_L\): \(9L,1V\)
+with prior \(\Pr(S_V)=\Pr(S_L)=1/2\).
+
+Strategy: Eat 1 cupcake. If it is vanilla, guess vanilla; if it is lemon, guess lemon.
+
+Step 1: Posterior after one observation
+If the first cupcake is vanilla (event \(X=V\)): \begin{align*} \Pr(S_V \mid X = V) &=  \frac{\Pr(X = V \mid S_V)\Pr(S_V)} {\Pr(X = V \mid S_V)\Pr(S_V) + \Pr(X = V \mid S_L)\Pr(S_L)} \\ &= \frac{(9/10)(1/2)} {(9/10)(1/2) + (1/10)(1/2)} \\ &= \frac{9}{10}. \end{align*}
+Similarly, if \(X=L\), then \(\Pr(S_L\mid X=L)=9/10\).
+
+So after one cupcake, the flavor you just ate is the majority flavor with probability \(9/10\).
+
+Step 2: Expected payout conditional on the observed flavor
+Suppose \(X=V\) and you guess vanilla.
+- Under \(S_V\) (probability \(9/10\)), you have eaten 1 vanilla, leaving \(8\) vanilla cupcakes, so payout \(=8\).
+- Under \(S_L\) (probability \(1/10\)), you have eaten the single vanilla (since \(S_L\) has only 1 vanilla), leaving \(0\) vanilla, so payout \(=0\).
+Thus
+\[\mathbb{E}[\text{payout}\mid X=V,\ \text{guess }V]=\frac{9}{10}\cdot 8+\frac{1}{10}\cdot 0=7.2.\]
+By symmetry the same value holds if \(X=L\) and you guess lemon.
+
+Step 3: Unconditional expected payout
+Because \(\Pr(X=V)=\Pr(X=L)=1/2\) by symmetry, the overall expected payout is still \(7.2\).
+
+Why this is optimal (brief check against natural alternatives):
+- Guess immediately without eating: expected payout \(=\tfrac12\cdot 9+\tfrac12\cdot 1=5\).
+- Eat 2 and guess the observed majority: you gain only slightly more confidence in the 9–1 state but you have already reduced the remaining majority count from (at most) 8 down to (at most) 7, and sometimes to 6; the net expectation is lower than 7.2.
+- Eating more cupcakes further reduces the maximum remaining payout while providing diminishing informational benefit in this two-point prior.
+
+Therefore the optimal policy is to eat exactly one cupcake and guess its flavor, yielding maximum expected payout
+\[\boxed{7.2}\ \text{dollars}.\]
+
+[Source: https://www.tradermath.org/brainteasers/cupcake-bayesian-payout]
+========================================
+
+[Q9] Burning Ropes II
+----------------------------------------
+Category: Reasoning
+
+You have two ropes, A and B. Each rope takes exactly 1 hour to burn from end to end, but each rope may burn at a non-uniform rate along its length (so half the rope is not necessarily 30 minutes). You may light rope ends at any times you like, and you can light multiple ends (including both ends of the same rope). You have no other timing device.
+
+How can you measure exactly 15 minutes?
+
+Hints:
+- Exploit the fact that burning from both ends forces completion in half the total time, regardless of non-uniformity.
+- Try to create a 30-minute event first, then split it again.
+- You can use rope B not only as a timer but also as part of the mechanism that creates a timer.
+
+Answer:
+Light rope A at both ends and rope B at one end at the same time. Rope A will burn out in exactly \(30\) minutes (because burning from both ends exhausts the full rope-length in half the total time, independent of burn-rate irregularities).
+
+At the moment rope A finishes (this marks \(30\) minutes), immediately light the other end of rope B. From that moment, rope B is burning from both ends and will finish in \(30/2 = 15\) minutes. The time from lighting the second end of rope B until rope B is fully burned is exactly \(15\) minutes.
+
+[Source: https://www.tradermath.org/brainteasers/burning-ropes-ii]
+========================================
+
+[Q10] Extinction of a Duplicating Cell Line
+----------------------------------------
+Category: Probability
+
+A single cell evolves in discrete time. In each period it independently:
+- dies with probability \(1/4\),
+- does nothing (stays as one cell) with probability \(1/4\),
+- duplicates (becomes two cells) with probability \(1/2\).
+
+All cells behave independently and identically each period. Starting from one cell, what is the probability that the population eventually dies out (hits zero and stays there)?
+
+Hints:
+- Model it as a Galton–Watson branching process; extinction probability solves a fixed-point equation.
+- Let \(q\) be the extinction probability starting from one cell. Condition on what happens in the first period.
+- Be careful: the “do nothing” outcome still counts as one offspring.
+
+Answer:
+Let \(q\) be the probability of eventual extinction starting from a single cell. View one period as producing a random number of offspring \(X\in\{0,1,2\}\) with \(\mathbb{P}(X=0)=1/4\), \(\mathbb{P}(X=1)=1/4\), \(\mathbb{P}(X=2)=1/2\).
+
+By branching-process logic, extinction occurs if and only if all descendant lines go extinct. Conditioning on \(X\),
+\[q=\tfrac{1}{4}\cdot 1+\tfrac{1}{4}\cdot q+\tfrac{1}{2}\cdot q^2.\]
+Rearrange:
+\[\tfrac{1}{2}q^2-\tfrac{3}{4}q+\tfrac{1}{4}=0\quad\Longrightarrow\quad 2q^2-3q+1=0.\]
+Factor:
+\[(2q-1)(q-1)=0\Rightarrow q\in\{\tfrac{1}{2},1\}.\]
+The mean offspring is \(\mathbb{E}[X]=0\cdot\tfrac{1}{4}+1\cdot\tfrac{1}{4}+2\cdot\tfrac{1}{2}=\tfrac{5}{4}>1\), so extinction is not certain; we take the smaller fixed point. Thus \(q=\tfrac{1}{2}\).
+
+Therefore, the probability that all cells eventually die out is \(\boxed{1/2}\).
+
+[Source: https://www.tradermath.org/brainteasers/extinction-of-a-duplicating-cell-line]
+========================================
+
+[Q11] Halfway to the Edge
+----------------------------------------
+Category: Probability
+
+A point is drawn uniformly at random from the disk (including the boundary) of a circle with radius \(R\). What is the probability that the selected point lies within distance \(R/2\) of the center?
+
+Assume “uniformly at random” means uniform over area (Lebesgue measure) on the disk.
+
+Hints:
+- Uniform over area means probabilities are proportional to areas, not to radii.
+- Translate the event “within distance \(R/2\)” into a smaller disk and compare areas.
+- If you instead sampled the radius \(r\) uniformly on \([0,R]\), you would get a different answer; why?
+
+Answer:
+Let \(X\) be the random point drawn uniformly from the disk of radius \(R\). The event of interest is \(\{\|X\| \le R/2\}\), which corresponds to the sub-disk of radius \(R/2\).
+
+Under area-uniform sampling, the probability equals the ratio of areas:
+\[\Pr(\|X\|\le R/2)=\frac{\pi (R/2)^2}{\pi R^2}=\frac{1}{4}.\]
+
+So the probability is \(1/4\).
+
+[Source: https://www.tradermath.org/brainteasers/halfway-to-the-edge]
+========================================
+
+[Q12] Liars and Implications: Alice, Bob, and Charlie
+----------------------------------------
+Category: Reasoning
+
+Three people: Alice, Bob, and Charlie, each make a statement about who is lying or truthful. Each person is either fully truthful (their statement is true) or lying (their statement is false).
+
+- Alice: "If Bob is truthful, then Charlie is lying."  \((B \Rightarrow \neg C)\)
+- Bob: "If Charlie is lying, then Alice is truthful."  \((\neg C \Rightarrow A)\)
+- Charlie: "If Alice is lying, then Bob is also lying."  \((\neg A \Rightarrow \neg B)\)
+
+What is the maximum number of them that can be lying at the same time?
+
+Hints:
+- Translate 'truthful' as True and 'lying' as False, then rewrite each statement as a logical implication.
+- Remember: an implication \(P \Rightarrow Q\) is false only when \(P\) is true and \(Q\) is false.
+- Try to see if 'all three lying' is possible; if not, check whether 'exactly two lying' can happen.
+
+Answer:
+Let \(A,B,C\in\{\text{T},\text{F}\}\) denote whether Alice/Bob/Charlie are truthful (T) or lying (F). Each person’s truth status equals the truth value of their statement.
+
+Statements:
+\[A \leftrightarrow (B \Rightarrow \neg C)\]\[B \leftrightarrow (\neg C \Rightarrow A)\]\[C \leftrightarrow (\neg A \Rightarrow \neg B)\]
+Use \(P\Rightarrow Q\equiv \neg P\lor Q\):
+- Alice: \(B \Rightarrow \neg C\equiv \neg B\lor \neg C\), so \(A \leftrightarrow (\neg B\lor \neg C)\).
+- Bob: \(\neg C \Rightarrow A\equiv C\lor A\), so \(B \leftrightarrow (C\lor A)\).
+- Charlie: \(\neg A \Rightarrow \neg B\equiv A\lor \neg B\), so \(C \leftrightarrow (A\lor \neg B)\).
+
+Check whether 2 (or 3) liars can occur.
+
+1) Suppose two people are lying. Consider forcing \(A=\text{F}\) and \(B=\text{F}\). Then from Charlie’s equation,
+\[C \leftrightarrow (A\lor \neg B) = (\text{F}\lor \text{T})=\text{T}\Rightarrow C=\text{T}.\]
+Now verify Alice’s equation with \(B=\text{F}, C=\text{T}\):
+\[\neg B\lor \neg C = \text{T}\lor \text{F}=\text{T},\]
+but \(A=\text{F}\), contradicting \(A \leftrightarrow (\neg B\lor \neg C)\). So \((A,B)=(\text{F},\text{F})\) is impossible.
+
+Try \(A=\text{F}, C=\text{F}\). Then from Charlie’s equation,
+\[C \leftrightarrow (A\lor \neg B)\Rightarrow \text{F}=(\text{F}\lor \neg B)\Rightarrow \neg B=\text{F}\Rightarrow B=\text{T}.\]
+Now check Bob’s equation with \(C=\text{F}, A=\text{F}\):
+\[C\lor A = \text{F}\lor \text{F}=\text{F},\]
+but \(B=\text{T}\), contradiction. So \((A,C)=(\text{F},\text{F})\) is impossible.
+
+Try \(B=\text{F}, C=\text{F}\). From Bob’s equation,
+\[B \leftrightarrow (C\lor A)\Rightarrow \text{F}=(\text{F}\lor A)\Rightarrow A=\text{F}.\]
+Then all three would be lying. But check Alice’s statement truth value when \(B=\text{F}, C=\text{F}\):
+\[B \Rightarrow \neg C:\ \text{F} \Rightarrow \text{T} = \text{T},\]
+so Alice’s statement would be true, meaning \(A\) would have to be T, contradiction. Hence 3 liars is impossible, and this also rules out the configuration \((B,C)=(\text{F},\text{F})\).
+
+Therefore, having \(\ge 2\) liars leads to contradiction; the maximum is at most 1.
+
+2) Show that 1 liar is achievable. Take \(C=\text{F}\) and \(A=B=\text{T}\).
+- Alice: \(B\Rightarrow \neg C\) is \(\text{T}\Rightarrow \text{T}\), true.
+- Bob: \(\neg C\Rightarrow A\) is \(\text{T}\Rightarrow \text{T}\), true.
+- Charlie: \(\neg A\Rightarrow \neg B\) is \(\text{F}\Rightarrow \text{F}\), true, but Charlie is set to lying, so his statement must be false—wait: \(\text{F}\Rightarrow \text{F}\) is true, so this assignment fails.
+
+Instead, take \(A=\text{T}, B=\text{F}, C=\text{T}\).
+- Alice: \(B\Rightarrow \neg C\) is \(\text{F}\Rightarrow \text{F}\), true, matches \(A=\text{T}\).
+- Bob: \(\neg C\Rightarrow A\) is \(\text{F}\Rightarrow \text{T}\), true, but Bob is set to F, contradiction.
+
+Finally, take \(A=\text{F}, B=\text{T}, C=\text{T}\).
+- Alice: \(B\Rightarrow \neg C\) is \(\text{T}\Rightarrow \text{F}\), false, matches \(A=\text{F}\).
+- Bob: \(\neg C\Rightarrow A\) is \(\text{F}\Rightarrow \text{F}\), true, matches \(B=\text{T}\).
+- Charlie: \(\neg A\Rightarrow \neg B\) is \(\text{T}\Rightarrow \text{F}\), false, but Charlie is set to T, contradiction.
+
+Try \(A=\text{F}, B=\text{T}, C=\text{F}\).
+- Alice: \(\text{T}\Rightarrow \text{T}\) is true, but \(A\) is F, contradiction.
+
+Try \(A=\text{T}, B=\text{T}, C=\text{F}\).
+- Alice: \(\text{T}\Rightarrow \text{T}\) true (since \(\neg C\) is true), so \(A\) can be T.
+- Bob: \(\neg C\Rightarrow A\) is \(\text{T}\Rightarrow \text{T}\) true, so \(B\) can be T.
+- Charlie: \(\neg A\Rightarrow \neg B\) is \(\text{F}\Rightarrow \text{F}\) true, so \(C\) would have to be T, contradiction.
+
+Try \(A=\text{T}, B=\text{F}, C=\text{F}\).
+- Alice: \(\text{F}\Rightarrow \text{T}\) true, so \(A\) can be T.
+- Bob: \(\neg C\Rightarrow A\) is \(\text{T}\Rightarrow \text{T}\) true, but \(B\) is F, contradiction.
+
+Conclusion: the system admits only the all-true assignment \((A,B,C)=(\text{T},\text{T},\text{T})\). Hence the maximum number that can be lying is \(0\).
+
+So the maximum number of liars is \(\boxed{0}\).
+
+[Source: https://www.tradermath.org/brainteasers/liars-and-implications-alice-bob-and-charlie]
+========================================
+
+[Q13] Leading Digit 1 in a Triple-Die Product
+----------------------------------------
+Category: Probability
+
+Roll three fair six-sided dice and multiply the outcomes. What is the probability that the first base-10 digit of the product is 1? (Example: 3×6×6=108 starts with 1.)
+
+Hints:
+- A number starts with 1 iff its log base 10 has fractional part in [0, \(\log_{10}2\)).
+- Since the maximum product is 216, "starts with 1" means the product lies in \(\{1\}\cup[10,19]\cup[100,199]\).
+- Count ordered triples for each feasible target using sorted triples and permutation multiplicities (e.g., (1,2,5)→10, (3,6,6)→108).
+
+Answer:
+Step 1: The product starts with 1 iff it lies in \(\{1\}\cup[10,19]\cup[100,199]\). There are \(6^3=216\) ordered outcomes.
+
+Step 2 (Count 1 and 10–19):
+- \(1\): only \((1,1,1)\Rightarrow 1\) way.
+- 10–19: feasible products and counts of ordered triples are: \(10:6\) via \((1,2,5)\); \(12:15\) via \((1,2,6),(1,3,4),(2,2,3)\); \(15:6\) via \((1,3,5)\); \(16:6\) via \((1,4,4),(2,2,4)\); \(18:9\) via \((1,3,6),(2,3,3)\). Total \(42\).
+Thus up to 19 we have \(1+42=43\) favorable outcomes.
+
+Step 3 (Count 100–199): Sort triples and multiply by permutation counts.
+- \((3,6,6)\to108\): \(3\) orders
+- \((4,6,6)\to144\): \(3\) orders
+- \((5,6,6)\to180\): \(3\) orders
+- \((4,5,6)\to120\): \(6\) orders
+- \((5,5,6)\to150\): \(3\) orders
+- \((5,5,5)\to125\): \(1\) order
+- \((4,5,5)\to100\): \(3\) orders
+Total \(22\).
+
+Step 4 (Combine): Favorable outcomes \(=43+22=65\). Therefore
+\[\mathbb{P}(\text{leading digit is }1)=\frac{65}{216}\approx0.30093\]
+(Neatly close to \(\log_{10}2\approx0.30103\).)
+
+[Source: https://www.tradermath.org/brainteasers/leading-digit-1-in-a-triple-die-product]
+========================================
+
+[Q14] Hopscotch with a Two-Step Limit II
+----------------------------------------
+Category: Probability
+
+A frog starts at point A \((0,0)\) and wants to reach point B \((5,6)\). Each move is exactly one unit either Right \((R)\) or Up \((U)\). The frog is stubborn: it is not allowed to make 3 consecutive moves in the same direction (so \(RRR\) and \(UUU\) are forbidden as substrings).
+
+How many distinct valid paths are there from A to B?
+
+Hints:
+- Encode any path as a length-\(11\) string with exactly 5 \(R\)'s and 6 \(U\)'s, then impose the “no \(RRR\), no \(UUU\)” constraint.
+- A convenient state is the last move direction and the current run length (1 or 2).
+- Use dynamic programming: count ways to reach \((r,u)\) with state \((\text{last},\text{run})\).
+
+Answer:
+Any path corresponds to a sequence of length \(11\) with exactly \(5\) rights and \(6\) ups, avoiding \(RRR\) and \(UUU\).
+
+Let \(A_{r,u}^{(R,1)}\) be the number of valid partial paths that have taken \(r\) rights and \(u\) ups, ending in \(R\) with current run length 1. Define similarly \(A_{r,u}^{(R,2)}, A_{r,u}^{(U,1)}, A_{r,u}^{(U,2)}\). Transitions are
+\[A_{r,u}^{(R,1)}=A_{r-1,u}^{(U,1)}+A_{r-1,u}^{(U,2)}\]\[A_{r,u}^{(R,2)}=A_{r-1,u}^{(R,1)}\]\[A_{r,u}^{(U,1)}=A_{r,u-1}^{(R,1)}+A_{r,u-1}^{(R,2)}\]\[A_{r,u}^{(U,2)}=A_{r,u-1}^{(U,1)}\]
+with boundary conditions from the first move: \(A_{1,0}^{(R,1)}=1\), \(A_{0,1}^{(U,1)}=1\), and all other states at \((0,0)\) equal to 0.
+
+Iterating these recursions up to \((r,u)=(5,6)\) yields
+\[A_{5,6}^{(R,1)}=33,\quad A_{5,6}^{(R,2)}=28,\quad A_{5,6}^{(U,1)}=31,\quad A_{5,6}^{(U,2)}=21.\]
+Therefore the total number of valid paths is
+\[33+28+31+21=113.\]
+So there are \(113\) admissible paths.
+
+[Source: https://www.tradermath.org/brainteasers/hopscotch-with-a-two-step-limit-ii]
+========================================
+
+[Q15] Max of Three Integers from Pairwise Sums
+----------------------------------------
+Category: Math
+
+Three (not necessarily distinct) integers \(x,y,z\) are added in pairs. The three pairwise sums—taken once each—are \(39\), \(48\), and \(51\). What is the maximum possible value of \(\max\{x,y,z\}\)?
+
+Hints:
+- Among the three pairwise sums, the largest one must be the sum of the two largest integers.
+- type the sums so that each of \(x,y,z\) appears in exactly two equations.
+- Add all three pairwise sums together to relate them to \(x+y+z\).
+
+Answer:
+Let \(x,y,z\) be the integers and suppose the pairwise sums are \(x+y\), \(x+z\), \(y+z\) in some order. Without loss of generality, assign
+\[x+y=39\]\[x+z=48\]\[y+z=51\]Add all three equations:
+\[ (x+y)+(x+z)+(y+z)=39+48+51=138 \]so
+\[ 2(x+y+z)=138 \Rightarrow x+y+z=69. \]
+Now solve each variable by subtracting:
+\[ x=(x+y+z)-(y+z)=69-51=18, \]\[ y=(x+y+z)-(x+z)=69-48=21, \]\[ z=(x+y+z)-(x+y)=69-39=30. \]Therefore,
+\[\max\{x,y,z\}=30.\]
+
+[Source: https://www.tradermath.org/brainteasers/max-of-three-integers-from-pairwise-sums]
+========================================
+
+[Q16] One-Minute Bits: 
+log_2(100!)
+----------------------------------------
+Category: Math
+
+You have one minute and no calculator. Give a tight numerical estimate (within about 0.5) of \(\log_2(100!)\). You may use any approximation you can justify on the fly (e.g., Stirling).
+
+Hints:
+- Convert to natural logs: \(\log_2(x)=\ln(x)/\ln(2)\).
+- Stirling: \(\ln(n!) \approx n\ln n - n + \tfrac12\ln(2\pi n)\).
+- Remember \(\ln 2 \approx 0.693\), \(\log_2(10)\approx 3.322\).
+
+Answer:
+Use Stirling’s approximation:
+\[\ln(100!) \approx 100\ln(100) - 100 + \tfrac12\ln(2\pi\cdot 100).\]
+Compute pieces: \(\ln(100)=\ln(10^2)=2\ln 10\approx 2\cdot 2.302585=4.60517\), so \(100\ln(100)\approx 460.517\). Then \(460.517-100=360.517\). Next, \(2\pi\cdot 100\approx 628.319\), so \(\ln(628.319)\approx 6.443\) and \(\tfrac12\ln(628.319)\approx 3.222\). Thus
+\[\ln(100!) \approx 360.517+3.222=363.739.\]
+Convert to base 2:
+\[\log_2(100!)=\frac{\ln(100!)}{\ln 2}\approx \frac{363.739}{0.693147}\approx 524.6.\]
+So a good one-minute estimate is \(\log_2(100!)\approx 525\).
+
+[Source: https://www.tradermath.org/brainteasers/one-minute-bits-log-2-100]
+========================================
+
+[Q17] Minimum Before the First 3
+----------------------------------------
+Category: Probability
+
+You repeatedly roll a fair six-sided die until you see the first 3 (and then you stop). Let \(M\) be the minimum value observed among all rolls you made (including the final 3). What is \(\mathbb{E}[M]\)?
+
+Hints:
+- Use the identity \(\mathbb{E}[M]=\sum_{m\ge 1}\mathbb{P}(M\ge m)\) for integer-valued \(M\).
+- description of analyzing \(\mathbb{P}(M\ge m)\): all rolls must be at least \(m\), including the final 3.
+- For \(m\ge 4\), notice an impossibility because the stopping roll is exactly 3.
+
+Answer:
+Let \(T\) be the (random) time of the first 3, and \(M=\min\{X_1,\dots,X_T\}\).
+
+Use the tail-sum formula for nonnegative integer-valued variables:
+\[\mathbb{E}[M]=\sum_{m=1}^{\infty}\mathbb{P}(M\ge m).\]
+Because one of the observed rolls is the final roll \(X_T=3\), we immediately have \(M\le 3\). Hence \(\mathbb{P}(M\ge m)=0\) for \(m\ge 4\), so
+\[\mathbb{E}[M]=\mathbb{P}(M\ge 1)+\mathbb{P}(M\ge 2)+\mathbb{P}(M\ge 3).\]
+Now compute each probability.
+
+1) \(\mathbb{P}(M\ge 1)=1\) always.
+
+2) \(\mathbb{P}(M\ge 2)\): all rolls up to and including the first 3 must be in \(\{2,3,4,5,6\}\), i.e., we must never roll a 1 before stopping. Consider the process until hitting either 1 or 3. On any roll, \(\mathbb{P}(1)=1/6\), \(\mathbb{P}(3)=1/6\), and otherwise (\(2,4,5,6\)) we continue. By symmetry between 1 and 3 (equal probabilities each roll), the probability of hitting 3 before 1 is
+\[\mathbb{P}(M\ge 2)=\mathbb{P}(\text{hit 3 before 1})=\tfrac{1}{2}.\]
+
+3) \(\mathbb{P}(M\ge 3)\): since the final roll is 3, having \(M\ge 3\) means we never rolled 1 or 2 before stopping. Equivalently, we hit 3 before \(\{1,2\}\). Each roll has \(\mathbb{P}(3)=1/6\), \(\mathbb{P}(\{1,2\})=2/6\), and otherwise we continue. For a memoryless geometric race, the probability the first “absorbing” outcome is 3 equals its hazard over the total hazard:
+\[\mathbb{P}(M\ge 3)=\frac{(1/6)}{(1/6)+(2/6)}=\frac{1}{3}.\]
+
+Putting it together:
+\[\mathbb{E}[M]=1+\frac{1}{2}+\frac{1}{3}=\frac{11}{6}.\]
+
+[Source: https://www.tradermath.org/brainteasers/minimum-before-the-first-3]
+========================================
+
+[Q18] Pairs from a Tiny Face-Card Deck
+----------------------------------------
+Category: Probability
+
+A deck has 10 cards consisting of two copies each of 
+\(10, J, Q, K, A\). You are dealt 5 cards uniformly at random without replacement.
+
+Define a pair as a rank appearing exactly twice in your 5-card hand. Let \(X\) be the number of pairs in the hand.
+
+What is \(\mathbb{E}[X]\)?
+
+Hints:
+- Use linearity of expectation: write \(X\) as a sum of indicator variables, one per rank.
+- For a fixed rank (say A), compute \(\mathbb{P}\)(both As are in the 5-card hand).
+- Counting approach: favorable hands that include both copies of a given rank versus all possible hands. Hypergeometric also works.
+
+Answer:
+Let the five ranks be indexed by \(r \in \{10,J,Q,K,A\}\). Define the indicator \(I_r = 1\) if rank \(r\) appears twice in the hand (i.e., both copies are drawn), and \(0\) otherwise. Then \(X = \sum_r I_r\), so by linearity of expectation,
+\[\mathbb{E}[X] = \sum_r \mathbb{E}[I_r] = \sum_r \mathbb{P}(I_r=1).\]
+By symmetry, \(\mathbb{P}(I_r=1)\) is the same for each rank \(r\). Fix one rank, say A. The event \(I_A=1\) is that both As are included among the 5 drawn cards. The number of hands containing both As is \(\binom{8}{3}\) (choose the other 3 cards from the remaining 8 non-A cards), and the total number of hands is \(\binom{10}{5}\). Hence
+\[\mathbb{P}(I_A=1)=\frac{\binom{8}{3}}{\binom{10}{5}}=\frac{56}{252}=\frac{2}{9}.\]
+Therefore,
+\[\mathbb{E}[X]=5\cdot \frac{2}{9}=\frac{10}{9}.\]
+
+[Source: https://www.tradermath.org/brainteasers/pairs-from-a-tiny-face-card-deck]
+========================================
+
+[Q19] Parity of the First Repeat in Coin Flips
+----------------------------------------
+Category: Probability
+
+You flip a fair coin until two consecutive flips match (HH or TT) for the first time. What is the probability that the total number of flips is even?
+
+Hints:
+- Before stopping, the sequence must alternate (HTHT... or THTH...).
+- Condition on the exact stopping time: you need alternating flips up to time n−1, then a match at time n.
+- Find P(N=n) and sum over even n using a geometric series.
+
+Answer:
+Let N be the stopping time (first occurrence of HH or TT). For the process to stop at time n ≥ 2, the first n−2 transitions must alternate (each with probability 1/2), and the n-th flip must match the (n−1)-th (probability 1/2). Hence \[P(N=n) = (1/2)^{n-1}.\] Therefore, the probability of an even number of flips is \[P(N \text{ even}) = \sum_{k=1}^{\infty} P(N=2k) = \sum_{k=1}^{\infty} (1/2)^{2k-1} = \tfrac{1}{2} \sum_{k=1}^{\infty} (1/4)^{k-1} = \tfrac{1}{2} \cdot \frac{1}{1-1/4} = \tfrac{2}{3}.\] Conclusion: \[P(N \text{ is even}) = \tfrac{2}{3}.\]
+
+[Source: https://www.tradermath.org/brainteasers/parity-of-the-first-repeat-in-coin-flips]
+========================================
+
+[Q20] Powers in Disguise
+----------------------------------------
+Category: Math
+
+Estimate
+\[\frac{2^2\cdot 3^3\cdot 4^4}{5^5}.\]
+Give a numerical value that is plausibly within about 5–10%.
+
+Hints:
+- Rewrite everything in terms of small primes and try to factor out a clean integer.
+- Look for a term of the form \((4/5)^5\) and approximate it iteratively.
+- Sanity-check by taking logs: \(\log(1-x)\approx -x\) for small \(x\).
+
+Answer:
+Start by rewriting \(4^4=(2^2)^4=2^8\), so
+\[\frac{2^2\cdot 3^3\cdot 4^4}{5^5}=\frac{2^{2+8}\cdot 3^3}{5^5}=27\cdot \frac{2^{10}}{5^5}.\]
+Now note that \(2^{10}=(2^2)^5=4^5\), hence
+\[27\cdot \frac{2^{10}}{5^5}=27\cdot \frac{4^5}{5^5}=27\cdot \left(\frac{4}{5}\right)^5.\]
+Approximate \((4/5)^5=0.8^5\) by successive multiplication:
+\[0.8^2=0.64,\quad 0.8^3=0.512,\quad 0.8^4=0.4096,\quad 0.8^5=0.32768.\]
+Then
+\[27\times 0.32768\approx 27\times 0.33-27\times 0.00232=8.91-0.063\approx 8.85.\]
+So the estimate is about \(8.85\).
+
+[Source: https://www.tradermath.org/brainteasers/powers-in-disguise]
+========================================
+
+[Q21] Random Walk on a Cube: Hitting the Opposite Vertex
+----------------------------------------
+Category: Probability
+
+You start at a vertex of a cube. Each minute you move along one adjacent edge chosen uniformly at random (so from any vertex you pick one of its 3 neighbors with probability \(1/3\)). Let \(T\) be the first time you reach the vertex opposite your starting point (graph distance 3). What is \(\mathbb{E}[T]\)?
+
+Hints:
+- Exploit symmetry: states can be grouped by graph distance from the target (or from the start).
+- Set up a small system of equations for expected hitting times from each distance class.
+- From a vertex at distance 1 from the start, how many neighbors are at distance 0 vs 2? Similarly from distance 2.
+
+Answer:
+By symmetry, expected time depends only on the distance to the target vertex. Let \(E_d\) be the expected remaining time to hit the target when you are at distance \(d\in\{0,1,2,3\}\) from it. Then \(E_0=0\).
+
+From distance 1 to the target, you have 1 neighbor at distance 0 and 2 neighbors at distance 2, so
+\[E_1=1+\tfrac{1}{3}E_0+\tfrac{2}{3}E_2.\]
+From distance 2, you have 2 neighbors at distance 1 and 1 neighbor at distance 3, so
+\[E_2=1+\tfrac{2}{3}E_1+\tfrac{1}{3}E_3.\]
+From distance 3 (the starting corner relative to the target), all 3 neighbors are at distance 2, so
+\[E_3=1+E_2.\]
+Substitute \(E_0=0\) and \(E_3=1+E_2\) into the second equation:
+\[E_2=1+\tfrac{2}{3}E_1+\tfrac{1}{3}(1+E_2).\]
+Rearranging gives \(\tfrac{2}{3}E_2=\tfrac{4}{3}+\tfrac{2}{3}E_1\), so \(E_2=2+E_1\).
+
+Plug into the first equation:
+\[E_1=1+\tfrac{2}{3}(2+E_1)=1+\tfrac{4}{3}+\tfrac{2}{3}E_1.\]
+Thus \(\tfrac{1}{3}E_1=\tfrac{7}{3}\), so \(E_1=7\). Then \(E_2=9\) and \(E_3=1+E_2=10\).
+
+Therefore \(\mathbb{E}[T]=E_3=10\) minutes.
+
+[Source: https://www.tradermath.org/brainteasers/random-walk-on-a-cube-hitting-the-opposite-vertex]
+========================================
+
+[Q22] Powers Under a Thousand
+----------------------------------------
+Category: Math
+
+Count how many distinct integers less than \(1000\) can be written as \(a^b\), where \(a\) and \(b\) are positive integers with \(a>2\) and \(b>2\).
+
+Hints:
+- Start by noting \(b\ge 3\), so \(a^3<1000\) implies \(a\le 9\).
+- Be careful about duplicates like \(4^3=8^2\), but note \(b>2\) rules out squares.
+- Organize by exponent: count all cubes, then add fourth powers, etc., stopping when \(3^b\ge 1000\).
+
+Answer:
+Since \(b>2\), the smallest exponent is \(3\). For cubes, \(a^31000\), so no more.
+
+There are no duplicates across these counts because duplicates among perfect powers below \(1000\) would require a square representation (e.g., \(4^3=8^2\)), but \(b>2\) excludes \(b=2\). Therefore the total is \(7+3+1+1=12\).
+
+[Source: https://www.tradermath.org/brainteasers/powers-under-a-thousand]
+========================================
+
+[Q23] Roots of Ten, Fast
+----------------------------------------
+Category: Math
+
+Without a calculator, estimate
+\[S=\sum_{n=2}^{10} 10^{1/n}\]
+to the nearest integer. You may use simple inequalities and approximations (e.g., monotonicity of \(10^{1/n}\) in \(n\)).
+
+Hints:
+- Compute \(\sqrt{10}\) and \(\sqrt[3]{10}\) roughly; the remaining terms lie between \(1\) and \(2\).
+- Hints can be made sharper by bounding \(10^{1/n}=e^{\ln(10)/n}\) using \(e^x\approx 1+x\) for small \(x\).
+- If you approximate \(10^{1/n}\approx 1+\ln(10)/n\) for \(n\ge 4\), you only need a few harmonic-number sums.
+
+Answer:
+A quick anchor: \(\sqrt{10}\approx 3.16\) and \(\sqrt[3]{10}\approx 2.15\).
+
+For \(n\ge 4\), write \(10^{1/n}=e^{\ln(10)/n}\) with \(\ln(10)\approx 2.30\). Using \(e^x\approx 1+x\) when \(x\) is moderate-to-small gives
+\[10^{1/n}\approx 1+\frac{\ln(10)}{n}.\]
+Then
+\[\sum_{n=4}^{10} 10^{1/n}\approx \sum_{n=4}^{10}\left(1+\frac{2.30}{n}\right)=7+2.30\sum_{n=4}^{10}\frac{1}{n}.\]
+Compute \(\sum_{n=4}^{10} \frac{1}{n}\approx 0.25+0.20+0.1667+0.1429+0.125+0.1111+0.10\approx 1.10\). So
+\[\sum_{n=4}^{10} 10^{1/n}\approx 7+2.30(1.10)\approx 9.53.\]
+Add the first two terms:
+\[S\approx 3.16+2.15+9.53=14.84,\]
+which rounds to \(15\).
+
+[Source: https://www.tradermath.org/brainteasers/roots-of-ten-fast]
+========================================
+
+[Q24] Sequential Bribery Under Majority Rule
+----------------------------------------
+Category: Reasoning
+
+Five pirates must split 100 gold coins. Pirates have strict rank ordering: level 5 (highest, leader) down to level 1 (lowest). The current leader proposes an allocation \((g_5,g_4,g_3,g_2,g_1)\) with \(\sum g_i=100\) and \(g_i\ge 0\) integers. All pirates, including the proposer, vote simultaneously. If at least 50% vote yes, the plan is implemented. Otherwise, the proposer is thrown overboard and the next-highest pirate becomes leader for the next round with the remaining pirates. 
+
+Assume each pirate is perfectly rational, extremely greedy, and has lexicographic preferences: they maximize (i) their own gold, then (ii) the probability they survive (equivalently, prefer any outcome where they are not thrown overboard), with common knowledge of rationality.
+
+What allocation should the level-5 leader propose to maximize their own gold while ensuring acceptance?
+
+Hints:
+- Work backward from the subgame with 2 pirates to determine each pirate’s continuation value (how many coins they can guarantee if the current proposal fails).
+- A pirate votes yes if the offer is strictly better than what they would get in the next round (ties can be broken against the proposer if greed is primary).
+- With \(n\) pirates, acceptance requires at least \(\lceil n/2\rceil\) yes votes, including the proposer’s own vote.
+
+Answer:
+Solve by backward induction.
+
+With 2 pirates (levels 2 and 1), level-2 needs \(\lceil 2/2\rceil=1\) yes vote. They vote yes themselves, so they can propose \((100,0)\).
+
+With 3 pirates (levels 3,2,1), level-3 needs \(\lceil 3/2\rceil=2\) yes votes. If level-3 is rejected, the 2-pirate outcome is \((100,0)\) for (2,1), so level-1’s continuation payoff is 0. Level-3 buys level-1 with 1 coin and gives level-2 zero: \((99,0,1)\) for (3,2,1).
+
+With 4 pirates (levels 4,3,2,1), level-4 needs \(\lceil 4/2\rceil=2\) yes votes. If rejected, the 3-pirate outcome is \((99,0,1)\) for (3,2,1), so continuation payoffs are: level-3 gets 99, level-2 gets 0, level-1 gets 1. Level-4 secures level-2’s vote by offering 1 (strictly better than 0) and offers 0 to levels 3 and 1: \((99,0,1,0)\) for (4,3,2,1).
+
+With 5 pirates (levels 5,4,3,2,1), level-5 needs \(\lceil 5/2\rceil=3\) yes votes. If rejected, the 4-pirate outcome is \((99,0,1,0)\) for (4,3,2,1), so continuation payoffs are: level-4 gets 99, level-3 gets 0, level-2 gets 1, level-1 gets 0. Level-5 already has one yes vote (their own), so they need two more. The cheapest coalition is to bribe the pirates with zero continuation value: levels 3 and 1, each with 1 coin. Thus propose
+\[ (g_5,g_4,g_3,g_2,g_1)=(98,0,1,0,1). \]
+This yields yes votes from levels 5, 3, and 1, meeting the 50% rule, and maximizes level-5’s gold.
+
+[Source: https://www.tradermath.org/brainteasers/sequential-bribery-under-majority-rule]
+========================================
+
+[Q25] Stopping for the Next Bill
+----------------------------------------
+Category: Probability
+
+A hat contains 100 one-dollar bills, 10 ten-dollar bills, and 1 one-hundred-dollar bill (111 bills total). You draw bills uniformly at random without replacement and observe each draw.
+
+At any time (including immediately at time 0), you may declare “stop.” After you stop, exactly one more bill is drawn; you do not see it in advance, and that next bill becomes your payoff.
+
+What stopping rule maximizes your expected payoff? What is the fair entry price (the most you would pay to play)?
+
+Hints:
+- Think of a “state” as the remaining counts 
+\((n_1,n_{10},n_{100})\) in the hat right before you decide to stop or continue.
+- If you stop in state \((n_1,n_{10},n_{100})\), your expected payoff is just the mean of the remaining values.
+- If you continue exactly one more draw, compare the expected value from stopping now versus the expected value after one more observed draw (a one-step look-ahead).
+- The $100 bill creates a sharp option value: the moment it is drawn (and thus removed), the problem becomes much less attractive.
+
+Answer:
+Let the state be the remaining counts \((n_1,n_{10},n_{100})\) right before your decision, with total \(N=n_1+n_{10}+n_{100}\).
+
+If you stop now, the next bill is a random remaining bill, so the conditional expected payoff is
+\[V_{\text{stop}}(n_1,n_{10},n_{100})=\frac{1\cdot n_1+10\cdot n_{10}+100\cdot n_{100}}{N}.\]
+If you continue one more draw, you observe a bill and then can still choose to stop. This is an optimal stopping problem; the key comparison is whether stopping now beats the value of waiting one more draw and then behaving optimally.
+
+An important simplification: \(n_{100}\in\{0,1\}\). If \(n_{100}=0\), the remaining pool has only $1 and $10 bills, and the best you can ever do is at most $10 in expectation; furthermore, observing additional $1/$10 draws cannot create “new” high-value mass. In that subproblem, the optimal action is to stop immediately when \(n_{100}=0\) because there is no upside from waiting (you are simply reshuffling the same support \{1,10\} while risking that the conditional mean drifts down as $10s get used up).
+
+So the real option value is while \(n_{100}=1\). In that case
+\[V_{\text{stop}}=\frac{n_1+10n_{10}+100}{n_1+n_{10}+1}.\]
+If you wait, the only event that permanently harms you is drawing the $100 bill (since after that you should stop immediately with \(n_{100}=0\)). Hence waiting is attractive only while the $100 is still in the hat and the remaining conditional mean (given \(n_{100}=1\)) is sufficiently high relative to the “post-$100” mean (given \(n_{100}=0\)).
+
+A natural threshold rule is optimal: continue drawing while \(n_{100}=1\) and sufficiently many low bills remain that the $100 has not yet become “too unlikely” relative to the current average; stop once the remaining pool (conditional on \(n_{100}=1\)) is no longer worth the risk of losing the option by drawing the $100.
+
+Because only the $100 creates option value, this threshold ends up being: keep drawing until roughly half of the $1 and $10 bills are gone, provided the $100 has not been drawn; if the $100 is drawn at any time, stop immediately on the next decision (since then \(n_{100}=0\)). Equivalently, you stop around the time the survival probability of the $100 in the hat has fallen to about \(1/2\), which occurs near the halfway point of the deck.
+
+For pricing, a fair entry price is the ex-ante expected value of the bill you will receive under the optimal rule. A common benchmark (and the fair price if you were forced to stop immediately at time 0) is the unconditional mean of a random bill:
+\[\mathbb{E}[X]=\frac{100\cdot 1+10\cdot 10+1\cdot 100}{111}=\frac{300}{111}\approx 2.7027.\]
+Under the optimal stopping rule, the value is weakly higher than \(300/111\) due to the option to condition on the $100 still being present; thus \(300/111\) is a conservative “would-pay-at-least” fair price, and the true fair price equals the optimal stopping expected payoff.
+
+[Source: https://www.tradermath.org/brainteasers/stopping-for-the-next-bill]
+========================================
+
+[Q26] The Coin That Lets You Stay
+----------------------------------------
+Category: Probability
+
+A casino offers the following game. You pay \(100\) dollars upfront to enter. A biased coin lands heads with probability \(0.4\) (tails with probability \(0.6\)).
+
+Each time you flip:
+- If you get heads, you immediately receive \(100\) dollars and you are allowed (forced) to flip again.
+- If you get tails, you receive nothing for that flip and the game ends.
+
+Let \(X\) be the total dollars you receive from the casino (not net of the entry fee). What is \(\mathbb{E}[X]\)? Also state the expected net value \(\mathbb{E}[X-100]\).
+
+Hints:
+- Let \(N\) be the number of heads before the first tail. What distribution does \(N\) have?
+- Write the payout as \(X=100N\).
+- Use the recursion \(\mathbb{E}[X]=0.4(100+\mathbb{E}[X])+0.6\cdot 0\).
+
+Answer:
+Let \(N\) be the number of heads observed before the first tail. Then \(N\) is geometric-with-support-\(\{0,1,2,\dots\}\) counting successes before the first failure, with success probability \(p=0.4\) and failure probability \(q=0.6\). Each head pays \(100\), so \(X=100N\).
+
+Using the standard mean \(\mathbb{E}[N]=\dfrac{p}{q}\), we get \[\mathbb{E}[X]=100\,\mathbb{E}[N]=100\cdot\frac{0.4}{0.6}=\frac{200}{3}\approx 66.67.\]
+
+Equivalently, a one-line recursion gives the same result: \(\mathbb{E}[X]=0.4(100+\mathbb{E}[X])\), so \(0.6\mathbb{E}[X]=40\), hence \(\mathbb{E}[X]=200/3\).
+
+The expected net value is \[\mathbb{E}[X-100]=\frac{200}{3}-100=-\frac{100}{3}\approx -33.33.\]
+
+[Source: https://www.tradermath.org/brainteasers/the-coin-that-lets-you-stay]
+========================================
+
+[Q27] Testing Positive: What’s the True Infection Probability?
+----------------------------------------
+Category: Probability
+
+A rare disease affects 1% of the population. A diagnostic test returns a positive result with probability 0.99 if a person is truly infected (99% sensitivity), and it returns a positive result with probability 0.05 if a person is not infected (5% false-positive rate). You meet a randomly selected person whose test came back positive. What is the probability this person is actually infected?
+
+Hints:
+- Draw a probability tree separating “infected” vs “not infected,” then apply the test’s conditional probabilities.
+- Compute the overall probability of a positive test via the law of total probability.
+- Use Bayes’ rule: \(\mathbb{P}(D\mid +)=\frac{\mathbb{P}(+\mid D)\mathbb{P}(D)}{\mathbb{P}(+)}\).
+
+Answer:
+Let \(D\) be the event “person has the disease” and \(+\) be the event “test is positive.” We are given \(\mathbb{P}(D)=0.01\), \(\mathbb{P}(+\mid D)=0.99\), and \(\mathbb{P}(+\mid D^c)=0.05\).
+
+1) First compute the unconditional probability of a positive test using the law of total probability:
+\[\mathbb{P}(+)=\mathbb{P}(+\mid D)\mathbb{P}(D)+\mathbb{P}(+\mid D^c)\mathbb{P}(D^c)=0.99\cdot 0.01+0.05\cdot 0.99\]\[\mathbb{P}(+)=0.0099+0.0495=0.0594\]
+2) Apply Bayes’ theorem:
+\[\mathbb{P}(D\mid +)=\frac{\mathbb{P}(+\mid D)\mathbb{P}(D)}{\mathbb{P}(+)}=\frac{0.99\cdot 0.01}{0.0594}=\frac{0.0099}{0.0594}=\frac{1}{6}\]
+Therefore, the probability the person is affected given a positive test is \(\boxed{\tfrac{1}{6}\approx 0.1667}\).
+
+[Source: https://www.tradermath.org/brainteasers/testing-positive-what-s-the-true-infection-probability]
+========================================
+
+[Q28] The Differential Dice Stopping Game
+----------------------------------------
+Category: Probability
+
+You repeatedly roll two fair six-sided dice, one red and one blue. In any non-terminal round, your payoff is \(B-R\) if the blue die \(B\) is strictly larger than the red die \(R\); otherwise the payoff is \(0\). If you roll doubles (\(B=R\)), the game stops immediately after that roll (and that terminal roll pays \(0\)). If you do not roll doubles, you collect the round’s payoff and roll again under the same rules.
+
+What is the fair value (expected present value with no discounting) of this game?
+
+Hints:
+- Compute the expected payoff conditional on a non-double round, then combine with the geometric stopping structure.
+- The game ends with probability \(1/6\) each round. Use a recursion like \(V=\mathbb{E}[\text{payoff}]+\Pr(\text{continue})V\).
+- For a single roll, \(\mathbb{E}[(B-R)_+]\) can be computed by summing over differences \(d=1,\dots,5\).
+
+Answer:
+Let \(V\) be the fair value from the start of a round (before rolling). On a given roll, the terminal event is \(B=R\), which occurs with probability \(6/36=1/6\) and yields payoff \(0\). Otherwise you continue and may have a positive payoff.
+
+First compute the unconditional expected one-roll payoff \(g=\mathbb{E}[(B-R)_+]\). For a difference \(d\in\{1,\dots,5\}\), the number of outcomes with \(B-R=d\) is \(6-d\), so
+\[g=\frac{1}{36}\sum_{d=1}^5 d(6-d)=\frac{1}{36}(5+8+9+8+5)=\frac{35}{36}.\]
+The continuation probability is \(\Pr(B\neq R)=5/6\). The value satisfies the recursion
+\[V=g+\Pr(B\neq R)\,V=\frac{35}{36}+\frac{5}{6}V.\]
+Solving,
+\[V\Big(1-\frac{5}{6}\Big)=\frac{35}{36}\quad\Rightarrow\quad V=\frac{35}{36}\cdot 6=\frac{35}{6}.\]
+So the fair value is \(\boxed{35/6\approx 5.8333}\).
+
+[Source: https://www.tradermath.org/brainteasers/the-differential-dice-stopping-game]
+========================================
+
+[Q29] The Lonely Boxes II
+----------------------------------------
+Category: Probability
+
+You have 10 labeled boxes and you throw 18 balls into them independently, each ball choosing a box uniformly at random (probability \(1/10\) per box). What is the expected number of empty boxes?
+
+Hints:
+- Use linearity of expectation: write the number of empty boxes as a sum of indicator variables.
+- For a fixed box, compute the probability it stays empty after 18 independent throws.
+
+Answer:
+Let \(I_j\) be the indicator that box \(j\) is empty after all 18 balls are placed. Then the number of empty boxes is \(E=\sum_{j=1}^{10} I_j\), so by linearity of expectation, \(\mathbb{E}[E]=\sum_{j=1}^{10}\mathbb{E}[I_j]=\sum_{j=1}^{10}\mathbb{P}(\text{box }j\text{ empty})\).
+
+For a fixed box \(j\), a single ball avoids it with probability \(9/10\). Independence across balls implies
+\[\mathbb{P}(\text{box }j\text{ empty})=\left(\frac{9}{10}\right)^{18}.\]
+Therefore
+\[\mathbb{E}[E]=10\left(\frac{9}{10}\right)^{18}.\]
+
+[Source: https://www.tradermath.org/brainteasers/the-lonely-boxes-ii]
+========================================
+
+[Q30] The Impossible Stop
+----------------------------------------
+Category: Probability
+
+You roll three fair six-sided dice. Let S be the sum of the three faces each roll. If S ≥ 3 you must roll again; if S < 3 the game ends. Your payoff is the cumulative sum of all S observed until the game stops. 
+
+What is the expected payoff?
+
+Hints:
+- What is the minimum possible value of the sum of three fair six-sided dice?
+- Does the stopping event S < 3 have positive probability?
+- If the game cannot stop, what happens to a sum that adds at least 3 each round?
+
+Answer:
+Let S be the sum of three fair dice in a roll. The minimum possible sum is \[\min S = 3\] The stopping rule is to stop when \(S<3\). But \[\mathbb{P}(S<3)=0\] because \(S\ge 3\) always. Hence the stopping time \(T\) is infinite almost surely: \[\mathbb{P}(T=\infty)=1\] The payoff is the cumulative sum \(X=\sum_{t=1}^{T} S_t\) Since \(T=\infty\) a.s. and each \(S_t\ge 3\), the partial sums diverge to \(+\infty\) a.s., so \[\mathbb{E}[X]=+\infty\]
+
+[Source: https://www.tradermath.org/brainteasers/the-impossible-stop]
+========================================
+
+[Q31] The Miserly Die: Paid the Minimum Unless You Match
+----------------------------------------
+Category: Probability
+
+You roll a fair 6-sided die twice. If the two rolls match, your payoff is $0. If they do not match, your payoff equals the lower of the two rolls (e.g., 
+(2,6) pays $2, and (5,1) pays $1). What is the expected payoff?
+
+Hints:
+- Exploit symmetry: treat the ordered pair 
+\((X,Y)\) as uniformly distributed over 36 outcomes.
+- Condition on the minimum 
+\(M=\min(X,Y)\) and whether a tie occurs.
+- Compute 
+\(\mathbb{E}[M\mathbf{1}\{X\neq Y\}]\) by summing over possible minima 
+\(m\in\{1,\dots,5\}\).
+
+Answer:
+Let \((X,Y)\) be i.i.d. uniform on \(\{1,\dots,6\}\). The payoff is \(\min(X,Y)\) if \(X\neq Y\), and \(0\) if \(X=Y\).
+
+For \(m\in\{1,\dots,5\}\), the event \(\min(X,Y)=m\) and \(X\neq Y\) occurs when one roll equals \(m\) and the other is in \(\{m+1,\dots,6\}\). There are \(2(6-m)\) ordered outcomes, each with probability \(1/36\). The contribution to the expectation from minimum \(m\) is therefore \(m\cdot \frac{2(6-m)}{36}\).
+
+So
+\[\mathbb{E}[\text{payoff}]=\sum_{m=1}^{5} m\cdot \frac{2(6-m)}{36}=\frac{2}{36}\sum_{m=1}^{5}(6m-m^2).\]
+Compute the sums \(\sum_{m=1}^{5} m=15\) and \(\sum_{m=1}^{5} m^2=55\), giving
+\[\mathbb{E}[\text{payoff}]=\frac{2}{36}(6\cdot 15-55)=\frac{2}{36}(90-55)=\frac{70}{36}=\frac{35}{18}\approx 1.9444.\]
+
+Expected payoff: 
+
+\(\frac{35}{18}\approx 1.94\)
+
+[Source: https://www.tradermath.org/brainteasers/the-miserly-die-paid-the-minimum-unless-you-match]
+========================================
+
+[Q32] The Ninth Root of Nine
+----------------------------------------
+Category: Math
+
+Without a calculator, estimate \(9^{1/9}\) to 2 decimal places. Your estimate should be justified by a quick approximation argument (not longhand arithmetic).
+
+Hints:
+- Rewrite \(9^{1/9}\) into a more familiar base such as \(3\).
+- Use logs: \(a^b=\exp(b\ln a)\). A decent mental value is \(\ln 3\approx 1.10\), so \(\ln 9\approx 2.20\).
+- Compare to a nearby known quantity like \(3^{1/3}\) or use a first-order Taylor expansion of \(\exp(x)\) around a small \(x\).
+
+Answer:
+Rewrite \(9^{1/9}=\exp\!\left(\tfrac{1}{9}\ln 9\right)\). Since \(\ln 9=2\ln 3\) and \(\ln 3\approx 1.0986\), we have \(\ln 9\approx 2.197\), so
+\[9^{1/9}=\exp\!\left(\tfrac{2.197}{9}\right)=\exp(0.244)\]. Use the expansion \(\exp(x)\approx 1+x+\tfrac{x^2}{2}\) for small \(x\):
+\[\exp(0.244)\approx 1+0.244+\tfrac{0.244^2}{2}=1+0.244+0.0298\approx 1.274\].
+So \(9^{1/9}\approx 1.27\), which rounds to \(1.28\) to 2DP (reasonable estimation range around \(1.27\)–\(1.28\)).
+
+[Source: https://www.tradermath.org/brainteasers/the-ninth-root-of-nine]
+========================================
+
+[Q33] The Noisy Juror Paradox
+----------------------------------------
+Category: Probability
+
+A 3-person jury must decide a binary outcome (say, Yes/No). Jurors 1 and 2 each vote correctly with probability \(p\) (independently, conditional on the true state). Juror 3 has no information and votes randomly, i.e., correctly with probability \(1/2\).
+
+You can pick the decision rule:
+- Rule M: take the majority vote of all 3 jurors.
+- Rule S: ignore everyone except Juror 1.
+
+Which rule has a higher probability of producing the correct outcome, as a function of \(p\)?
+
+Hints:
+- Condition on whether Jurors 1 and 2 agree or disagree.
+- When Jurors 1 and 2 disagree, the third juror becomes pivotal.
+- A random juror is correct with probability \(1/2\), but may still affect the decision.
+
+Answer:
+Let the true outcome be Yes. Jurors 1 and 2 vote Yes correctly with probability \(p\) each, independently. Juror 3 votes Yes with probability \(1/2\), independent of the state.
+
+Under Rule M, the decision is correct whenever at least two jurors vote Yes. Break into cases based on Jurors 1 and 2:
+
+If Jurors 1 and 2 both vote Yes (probability \(p^2\)), the majority is Yes regardless of Juror 3, so the decision is correct.
+
+If Jurors 1 and 2 both vote No (probability \((1-p)^2\)), then at most one Yes vote can occur (from Juror 3), so the majority is No and the decision is incorrect.
+
+If Jurors 1 and 2 disagree (probability \(2p(1-p)\)), then Juror 3 is pivotal and the majority is correct with probability \(1/2\).
+
+So the success probability under Rule M is \[P_M = p^2 + \tfrac{1}{2}\cdot 2p(1-p) = p^2 + p(1-p) = p.\]
+
+Under Rule S, success probability is simply \(P_S = p\).
+
+Therefore \(P_M = P_S = p\) for all \(p \in [0,1]\). The two rules are equally good: adding a random voter exactly cancels the benefit of using Juror 2 when the first two disagree.
+
+[Source: https://www.tradermath.org/brainteasers/the-noisy-juror-paradox]
+========================================
+
+[Q34] The Price of Curiosity (Four Boxes)
+----------------------------------------
+Category: Math
+
+There are 4 identical sealed boxes. Exactly one box contains \(100\) dollars and the other 3 contain \(0\). You may open boxes sequentially, paying \(x\) dollars per box opened. After each opening you observe the contents and may stop or continue. If you stop, you keep whatever money you have found (possibly \(0\)).
+
+Assuming risk-neutrality and that you choose the optimal stopping rule, what value of \(x\) makes you indifferent ex ante between playing and not playing (i.e., gives zero expected profit under optimal play)?
+
+Hints:
+- Work backward: if you have already opened \(k\) empty boxes, what is the value of opening one more?
+- After 3 empty boxes, the 4th must contain \(100\), so the last decision is deterministic.
+- At each stage compare the expected gain from the next opening to the cost \(x\).
+
+Answer:
+Let \(V_k\) be the ex ante value (expected net payoff from here onward) when you have already opened \(k\in\{0,1,2,3\}\) boxes and all were empty, before deciding whether to open another box.
+
+If \(k=3\), the last box surely has \(100\), so opening it yields \(V_3=\max\{0,100-x\}\).
+
+If \(k\in\{0,1,2\}\), the next unopened box contains \(100\) with probability \(\frac{1}{4-k}\) and \(0\) otherwise. If you open one more box, you pay \(x\), then either you find \(100\) and stop with net \(100-x\), or you find \(0\) and continue optimally with value \(V_{k+1}\). Thus the value of opening at state \(k\) is
+\[W_k=-x+\frac{1}{4-k}\cdot 100+\frac{3-k}{4-k}\,V_{k+1}.\]
+Optimality implies \(V_k=\max\{0,W_k\}\).
+
+Now find the threshold \(x\) such that starting value \(V_0=0\) (fair price).
+
+If \(x\ge 100\), then \(V_3=0\), which implies by backward induction \(V_2=V_1=V_0=0\); but for fairness we need the boundary where the player is just indifferent at the start, and that occurs in the interior case where opening is optimal at every stage.
+
+Assume opening is optimal throughout, so \(V_k=W_k\). Then from \(V_3=100-x\), compute
+\[V_2=-x+\frac{100}{2}+\frac{1}{2}V_3=-x+50+\frac{1}{2}(100-x)=100-\frac{3}{2}x,\]
+\[V_1=-x+\frac{100}{3}+\frac{2}{3}V_2=-x+\frac{100}{3}+\frac{2}{3}\Bigl(100-\frac{3}{2}x\Bigr)=100-2x,\]
+\[V_0=-x+\frac{100}{4}+\frac{3}{4}V_1=-x+25+\frac{3}{4}(100-2x)=100-\frac{5}{2}x.\]
+Fairness requires \(V_0=0\), hence \(100-\frac{5}{2}x=0\), so
+\[x=40.\]
+Check optimality: with \(x=40\), \(V_3=60\), \(V_2=40\), \(V_1=20\), \(V_0=0\), all nonnegative, so opening is indeed optimal (weakly at \(k=0\)). Therefore the fair value is \(x=40\).
+
+[Source: https://www.tradermath.org/brainteasers/the-price-of-curiosity-four-boxes]
+========================================
+
+[Q35] The One-Broken-Side Disc
+----------------------------------------
+Category: Probability
+
+A bag contains three discs, each with two sides:
+- Disc A has two working sides (WW)
+- Disc B has one working and one broken side (WB)
+- Disc C has two broken sides (BB)
+
+You draw one disc uniformly at random, then observe one randomly oriented side of that disc. The observed side is broken.
+
+What is the conditional probability that the other side of the same disc is also broken?
+
+Hints:
+- Treat each disc-side as an equally likely observation once a disc is drawn and a side is revealed at random.
+- Condition on the event that the observed side is broken and compare how many broken sides each disc can generate.
+- Use Bayes’ rule: \(P(BB\mid \text{broken observed})\propto P(\text{broken observed}\mid BB)P(BB)\).
+
+Answer:
+Let \(E\) be the event that the observed side is broken. The discs are chosen uniformly, so \(P(WW)=P(WB)=P(BB)=1/3\).
+
+Compute \(P(E\mid \cdot)\): for \(WW\), \(P(E\mid WW)=0\); for \(WB\), \(P(E\mid WB)=1/2\); for \(BB\), \(P(E\mid BB)=1\).
+
+Then \[P(E)=P(E\mid WW)P(WW)+P(E\mid WB)P(WB)+P(E\mid BB)P(BB)=0\cdot\tfrac13+\tfrac12\cdot\tfrac13+1\cdot\tfrac13=\tfrac12.\]
+
+By Bayes’ rule,
+\[P(BB\mid E)=\frac{P(E\mid BB)P(BB)}{P(E)}=\frac{1\cdot\tfrac13}{\tfrac12}=\tfrac23.\]
+
+If the disc is \(BB\), the other side is broken with probability 1; if it is \(WB\), the other side is working. Hence the probability the other side is also broken is \(\tfrac23\).
+
+[Source: https://www.tradermath.org/brainteasers/the-one-broken-side-disc]
+========================================
+
+[Q36] The Self-Powered Curve
+----------------------------------------
+Category: Math
+
+Compute the area under the curve \(y=x^x\) from \(x=3\) to \(x=5\). Give the exact expression if no elementary antiderivative exists, and provide a clean numerical approximation.
+
+Hints:
+- Try writing \(x^x=\exp(x\ln x)\). Does that help with an elementary antiderivative?
+- If there is no closed form, set it up as a definite integral and approximate numerically (Simpson’s rule works well on \([3,5]\)).
+- A quick accuracy check: compare to bounding rectangles using \(3^3\) and \(5^5\).
+
+Answer:
+The area is the definite integral \[\int_{3}^{5} x^x\,dx.\] There is no elementary antiderivative for \(x^x\), so an exact “closed form” in elementary functions is not available; the exact expression is simply \(\int_{3}^{5} x^x\,dx\).
+
+For a numerical value, apply Simpson’s rule with step \(h=0.5\) on nodes \(3,3.5,4,4.5,5\). Let \(f(x)=x^x\). Then \[\int_{3}^{5} f(x)\,dx\approx \frac{h}{3}\Big(f(3)+f(5)+4\big(f(3.5)+f(4.5)\big)+2f(4)\Big).\]
+Compute \(f(3)=3^3=27\), \(f(4)=4^4=256\), \(f(5)=5^5=3125\). Also \(f(3.5)=3.5^{3.5}=\exp(3.5\ln 3.5)\approx 81.21\) and \(f(4.5)=4.5^{4.5}=\exp(4.5\ln 4.5)\approx 871.48\).
+
+Plugging in, \[\int_{3}^{5} x^x\,dx\approx \frac{0.5}{3}\Big(27+3125+4(81.21+871.48)+2\cdot 256\Big)\approx 910.85.\]
+So \(\int_{3}^{5} x^x\,dx\approx 9.11\times 10^2\).
+
+[Source: https://www.tradermath.org/brainteasers/the-self-powered-curve]
+========================================
+
+[Q37] The Punished Minimum
+----------------------------------------
+Category: Probability
+
+You roll a fair 6-sided die twice. If the two rolls are different, you are paid the lower of the two outcomes (in dollars). If the two rolls are the same, you are paid \(0\). What is the expected payoff?
+
+Hints:
+- Let \(R_1,R_2\) be i.i.d. uniform on \(\{1,\dots,6\}\). Consider \(\min(R_1,R_2)\) but remember ties are zeroed out.
+- Count how many ordered pairs \((i,j)\) produce each possible payoff \(k\in\{1,\dots,5\}\).
+- For payoff \(k\), you need \(\min(i,j)=k\) and \(i\neq j\): that means one die shows \(k\) and the other shows something in \(\{k+1,\dots,6\}\).
+
+Answer:
+Let \(R_1,R_2\) be the two rolls and define the payoff \(Y\) by \(Y=\min(R_1,R_2)\) if \(R_1\neq R_2\), and \(Y=0\) if \(R_1=R_2\). All \(36\) ordered pairs are equally likely.
+
+For a payoff of \(k\in\{1,2,3,4,5\}\), we need \(\min(R_1,R_2)=k\) and the rolls to differ. That happens exactly when one roll equals \(k\) and the other is in \(\{k+1,\dots,6\}\). There are \(6-k\) choices for the larger number, and \(2\) ways to assign \(k\) to \(R_1\) or \(R_2\). So
+\[\mathbb{P}(Y=k)=\frac{2(6-k)}{36}.\]
+Then
+\[\mathbb{E}[Y]=\sum_{k=1}^{5} k\,\mathbb{P}(Y=k)=\frac{1}{36}\sum_{k=1}^{5}2k(6-k).\]
+Compute the sum:
+\[\mathbb{E}[Y]=\frac{1}{36}\cdot 2\sum_{k=1}^{5}(6k-k^2)=\frac{2}{36}\left(6\sum_{k=1}^{5}k-\sum_{k=1}^{5}k^2\right).\]
+Using \(\sum_{k=1}^{5}k=15\) and \(\sum_{k=1}^{5}k^2=55\),
+\[\mathbb{E}[Y]=\frac{2}{36}(6\cdot 15-55)=\frac{2}{36}(90-55)=\frac{70}{36}=\frac{35}{18}\approx 1.9444.\]
+So the expected payoff is \(\frac{35}{18}\approx 1.94\) dollars.
+
+[Source: https://www.tradermath.org/brainteasers/the-punished-minimum]
+========================================
+
+[Q38] The Warden’s Informative ‘Yes’
+----------------------------------------
+Category: Probability
+
+Three prisoners \(A,B,C\) face a lottery: exactly two will be freed tomorrow, with each pair \(\{A,B\},\{A,C\},\{B,C\}\) equally likely.
+
+Prisoner \(A\) asks the warden (who knows tomorrow’s outcome): “Will \(B\) be freed?” The warden answers “Yes.”
+
+Assume the warden answers truthfully, and if the true outcome frees \(B\) then he says “Yes” (no strategic dodging).
+
+What is \(\mathbb{P}(A\text{ is freed}\mid \text{warden says }B\text{ is freed})\)?
+
+Hints:
+- List the three equally likely pairs of freed prisoners.
+- Translate the warden’s statement into an event and condition on it.
+- Use \(\mathbb{P}(A\mid B)=\mathbb{P}(A\cap B)/\mathbb{P}(B)\) with events about being freed.
+
+Answer:
+Let the equally likely outcomes be the freed pairs \(\{A,B\},\{A,C\},\{B,C\}\), each with probability \(1/3\).
+
+Let \(B\) denote the event “\(B\) is freed” and \(A\) denote “\(A\) is freed.” The warden’s “Yes” is equivalent to conditioning on \(B\).
+
+Compute \(\mathbb{P}(B)\): outcomes containing \(B\) are \(\{A,B\}\) and \(\{B,C\}\), so \(\mathbb{P}(B)=2/3\).
+
+Compute \(\mathbb{P}(A\cap B)\): this happens only under \(\{A,B\}\), so \(\mathbb{P}(A\cap B)=1/3\).
+
+Bayes (or the definition of conditional probability) gives \[\mathbb{P}(A\mid B)=\frac{\mathbb{P}(A\cap B)}{\mathbb{P}(B)}=\frac{1/3}{2/3}=\frac{1}{2}.\]
+
+So the probability that \(A\) is freed, given the warden says \(B\) is freed, is \(1/2\).
+
+[Source: https://www.tradermath.org/brainteasers/the-wardens-informative-yes]
+========================================
+
+[Q39] Three Fishermen, One Barrel, and a Persistent Remainder
+----------------------------------------
+Category: Math
+
+A barrel contains an unknown number of fish. Three fishermen arrive one after another.
+
+Each fisherman, upon arrival, attempts to split the current fish into three equal piles. It always leaves a remainder of exactly one fish. The fisherman takes one full third of the fish plus the one leftover fish, and leaves the other two thirds in the barrel.
+
+After all three fishermen have done this (sequentially, starting from the original barrel), what is the minimum possible number of fish that could have been in the barrel initially?
+
+Hints:
+- Work backwards: after a fisherman acts, the remaining number must be divisible by 3.
+- If a fisherman sees \(\,N\), fish, then \(\,N \equiv 1 \pmod 3\), and the remaining fish equal \(\,\frac{2}{3}(N-1)\, \).
+- The minimum solution will come from keeping the intermediate numbers as small as possible while preserving integrality. Try iterating from the last fisherman back to the first.
+
+Answer:
+Let \(N_0\) be the initial number of fish, and \(N_1, N_2, N_3\) the number left after fisherman 1, 2, 3 respectively.
+
+If a fisherman sees \(N\) fish, the condition “remainder is exactly 1 when split into thirds” means \(N \equiv 1 \pmod 3\). He takes \(\frac{N-1}{3}+1\), leaving
+\[N' = N - \left(\frac{N-1}{3}+1\right) = \frac{2}{3}(N-1).\]
+So each step must satisfy \(N' = \frac{2}{3}(N-1)\) with \(N\equiv 1\pmod 3\).
+
+Work backwards. Write the inverse mapping from \(N'\) to \(N\):
+\[N = \frac{3}{2}N' + 1.\]
+Thus \(N'\) must be even to make \(N\) an integer.
+
+Start from the end. After the third fisherman, \(N_3\) is a nonnegative integer. To minimize \(N_0\), take the smallest \(N_3\) that allows all previous values to be integers.
+
+Take \(N_3=0\). Then \(N_2 = \frac{3}{2}\cdot 0 + 1 = 1\), but this is impossible because if fisherman 3 saw \(1\) fish, he would take \(\frac{1-1}{3}+1=1\) and leave \(0\) (that part is fine), yet fisherman 2 would have had to leave \(1\) fish, requiring \(N_2\) to be divisible by \(2\) when going backward further. Continue systematically:
+
+Backward recursion with the “must be even” constraint on \(N_{t+1}\):
+- Choose the smallest even \(N_3\) such that \(N_2=\frac{3}{2}N_3+1\) is feasible: \(N_3=2\) gives \(N_2=4\).
+- Then \(N_2\) must be even (to invert again), and \(4\) is even, so \(N_1=\frac{3}{2}\cdot 4+1=7\).
+- Now \(N_1\) must be even to invert again, but \(7\) is odd, so \(N_3=2\) fails.
+
+Try the next even \(N_3=4\): then \(N_2=7\) (odd), cannot invert. Next \(N_3=6\): \(N_2=10\) (even), then \(N_1=\frac{3}{2}\cdot 10+1=16\) (even), then
+\[N_0 = \frac{3}{2}\cdot 16 + 1 = 25.\]
+Check forward:
+- From \(N_0=25\): split into thirds gives remainder 1; fisherman takes \(\frac{24}{3}+1=9\), leaves \(16\).
+- From \(16\): remainder 1; takes \(\frac{15}{3}+1=6\), leaves \(10\).
+- From \(10\): remainder 1; takes \(\frac{9}{3}+1=4\), leaves \(6\).
+All steps satisfy the rule, so the minimum is \(25\).
+
+[Source: https://www.tradermath.org/brainteasers/three-fishermen-one-barrel-and-a-persistent-remainder]
+========================================
+
+[Q40] Three Blocks, How Many Colors?
+----------------------------------------
+Category: Probability
+
+A bag contains 3 red blocks, 4 blue blocks, and 2 green blocks (9 total). You draw 3 blocks uniformly at random without replacement to build a tower. What is (i) the probability the tower uses exactly 1 color (all three blocks the same color), and (ii) the probability the tower uses exactly 2 colors?
+
+Hints:
+- Count outcomes with combinations (order doesn’t matter).
+- For exactly 2 colors, think of splits like (2,1) across a chosen pair of colors.
+- Check that probabilities for 1, 2, and 3 colors sum to 1.
+
+Answer:
+Let the total number of unordered draws be \[\binom{9}{3}=84\].
+(i) Exactly 1 color (all three the same): Only red and blue have at least 3 blocks.
+- All red: \[\binom{3}{3}=1\]- All blue: \[\binom{4}{3}=4\]- All green is impossible since \(2<3\).
+
+Favorable outcomes: \[1+4=5.\]Thus \[\mathbb{P}(\text{exactly 1 color})=\frac{5}{84}.\](ii) Exactly 2 colors: Choose a color pair and count all \((2,1)\) splits.
+
+- Red & Blue: \[\binom{3}{2}\binom{4}{1}+\binom{3}{1}\binom{4}{2}=3\cdot 4+3\cdot 6=12+18=30\]- Red & Green: \[\binom{3}{2}\binom{2}{1}+\binom{3}{1}\binom{2}{2}=3\cdot 2+3\cdot 1=6+3=9\]- Blue & Green: \[\binom{4}{2}\binom{2}{1}+\binom{4}{1}\binom{2}{2}=6\cdot 2+4\cdot 1=12+4=16\]Total favorable outcomes: \[30+9+16=55.\]Therefore \[\mathbb{P}(\text{exactly 2 colors})=\frac{55}{84}.\](Quick check: exactly 3 colors would be \(\binom{3}{1}\binom{4}{1}\binom{2}{1}=24\), and \((5+55+24)/84=1\).)
+
+[Source: https://www.tradermath.org/brainteasers/three-blocks-how-many-colors]
+========================================
+
+[Q41] Three Friends, One Cloudy City
+----------------------------------------
+Category: Probability
+
+In London, it is raining with prior probability \(0.75\). You call three friends who are currently in London and ask: “Is it raining?” Each friend independently tells the truth with probability \(2/3\) and lies with probability \(1/3\), regardless of the weather. All three friends answer “Yes.”
+
+Assuming conditional independence across friends given the true weather state, what is \(\mathbb{P}(\text{Rain} \mid \text{3 Yes})\)?
+
+Hints:
+- Use Bayes’ rule with \(R\in\{0,1\}\) for rain/no-rain and \(Y\) for a “Yes” response.
+- Compute \(\mathbb{P}(3Y\mid R)\) and \(\mathbb{P}(3Y\mid \neg R)\) first.
+- A “Yes” is more likely under rain because truth-telling dominates lying. Quantify that likelihood ratio.
+
+Answer:
+Let \(R\) denote “it is raining.” The prior is \(\mathbb{P}(R)=0.75\), so \(\mathbb{P}(\neg R)=0.25\).
+
+If it is raining, a friend says “Yes” with probability \(2/3\) (truth). If it is not raining, a friend says “Yes” with probability \(1/3\) (lie). With conditional independence across friends,
+\[\mathbb{P}(3Y\mid R)=\left(\tfrac{2}{3}\right)^3=\tfrac{8}{27},\qquad \mathbb{P}(3Y\mid \neg R)=\left(\tfrac{1}{3}\right)^3=\tfrac{1}{27}.\]
+Bayes’ rule gives
+\[\mathbb{P}(R\mid 3Y)=\frac{\mathbb{P}(3Y\mid R)\mathbb{P}(R)}{\mathbb{P}(3Y\mid R)\mathbb{P}(R)+\mathbb{P}(3Y\mid \neg R)\mathbb{P}(\neg R)}=\frac{\frac{8}{27}\cdot 0.75}{\frac{8}{27}\cdot 0.75+\frac{1}{27}\cdot 0.25}.\]
+Cancel \(1/27\) and simplify:
+\[\mathbb{P}(R\mid 3Y)=\frac{8\cdot 0.75}{8\cdot 0.75+0.25}=\frac{6}{6.25}=0.96.\]
+
+[Source: https://www.tradermath.org/brainteasers/three-friends-one-cloudy-city]
+========================================
+
+[Q42] Tie During a Random Vote Count
+----------------------------------------
+Category: Probability
+
+A ballot box contains 400 slips: 100 for Party A and 300 for Party B. The slips are thoroughly mixed, then counted one-by-one in random order. Let \(A_t\) and \(B_t\) be the cumulative counts after \(t\ge 1\) slips have been drawn. What is the probability that at some point during counting (after counting has started), the running totals tie, i.e., \(A_t=B_t\) for at least one \(t\ge 1\)?
+
+Hints:
+- Model the running difference \(S_t=B_t-A_t\) as a lattice path with \(+1\) steps for B and \(-1\) steps for A.
+- A tie occurs exactly when the path hits \(0\). Consider counting paths that never hit \(0\) using a reflection / ballot-style argument.
+- Relate the number of sequences where B is always strictly ahead to a simple ratio involving the final vote totals.
+
+Answer:
+Encode the counting order as a sequence of length \(400\) with \(300\) symbols \(B\) and \(100\) symbols \(A\). Let \(S_t=B_t-A_t\). Then \(S_0=0\) and \(S_{400}=300-100=200\). A tie after counting starts occurs iff \(S_t=0\) for some \(t\ge 1\).
+
+It is easier to compute the complement event: \(S_t\neq 0\) for all \(t\ge 1\). Since \(S_1\) is either \(+1\) (if the first slip is B) or \(-1\) (if the first slip is A), avoiding \(0\) forever forces the walk to stay strictly on one side of \(0\) for all \(t\ge 1\).
+
+But \(S_{400}=200>0\), so the only way to avoid \(0\) is to have \(S_t>0\) for every \(t\ge 1\). In vote-count language: Party B must be strictly ahead after every counted ballot.
+
+By Bertrand's ballot theorem (strict version), the probability that in a random ordering of \(a\) votes for A and \(b\) votes for B with \(b>a\), the cumulative count of B is strictly greater than that of A at all times is
+\[\mathbb{P}(B_t>A_t\ \forall t\ge 1)=\frac{b-a}{b+a}.\]
+Here \(a=100\), \(b=300\), so
+\[\mathbb{P}(\text{no tie ever after start})=\frac{300-100}{300+100}=\frac{200}{400}=\frac{1}{2}.\]
+Therefore the desired probability of at least one tie after counting starts is
+\[x=1-\frac{1}{2}=\frac{1}{2}.\]
+
+[Source: https://www.tradermath.org/brainteasers/tie-during-a-random-vote-count-ballot-box-brainteaser]
+========================================
+
+[Q43] Toddlers at a Round Table: Who Sits Left of Brian?
+----------------------------------------
+Category: Reasoning
+
+Five toddlers—Anna (A), Brian (B), Charlie (C), Dixie (D), and Eva (E)—sit around a round table (so only relative order matters). They must satisfy:
+1) A will not sit next to B or E.
+2) B will not sit next to C.
+3) D will not sit next to E or C.
+You are told that D sits immediately to the right of A. Under these constraints, who sits immediately to the left of B?
+
+Hints:
+- Fix Anna at the top of the circle to eliminate rotational symmetry, then place Dixie immediately to her right.
+- Translate each “won’t sit next to” into banned neighboring pairs and track forced neighbors.
+- In a 5-person circle, once two adjacent seats are fixed, the remaining three seats are tightly constrained. Try to place Brian last.
+
+Answer:
+Let the circular order be read clockwise. Because only relative order matters, fix Anna at some seat. You are told Dixie is immediately to the right of Anna, so we have the adjacent pair \(A\text{ - }D\) with D clockwise from A.
+
+Now use the constraints.
+
+Step 1: Determine Anna’s other neighbor.
+Anna cannot sit next to Brian or Eva, so Anna’s two neighbors must be Dixie and Charlie. Since Dixie is already on Anna’s right, Charlie must be on Anna’s left:
+\[C\text{ - }A\text{ - }D\]Step 2: Determine Dixie’s other neighbor.
+Dixie cannot sit next to Eva or Charlie. One of Dixie’s neighbors is Anna, so Dixie’s other neighbor cannot be Eva or Charlie; the only remaining possibility is Brian. Hence:\[A\text{ - }D\text{ - }B\](again, reading clockwise).
+
+Step 3: Place the last remaining child.
+So far the circle contains the consecutive chain
+\[C\text{ - }A\text{ - }D\text{ - }B\]The only child not yet placed is Eva. In a 5-seat circle there is exactly one remaining seat, which must be adjacent to both Charlie and Brian, giving:
+\[C\text{ - }A\text{ - }D\text{ - }B\text{ - }E\text{ - }C\]Step 4: Read off the requested neighbor.
+In this arrangement, the person immediately to the left of Brian is Dixie.
+
+\[\boxed{\text{Dixie sits to the left of Brian.}}\]
+
+[Source: https://www.tradermath.org/brainteasers/toddlers-at-a-round-table-who-sits-left-of-brian]
+========================================
+
+[Q44] Two Sentences, Two Types
+----------------------------------------
+Category: Reasoning
+
+On an island of truth-telling knights and lying knaves, two people, A and B, stand before you. B declares: "We are both the same type" and also, "A always lies." Determine the type of each person.
+
+Hints:
+- Assume B is a knight and check whether both of B's statements can be true simultaneously.
+- If B is a knave, both statements must be false; translate each falsity into what it implies about A and B.
+- Formalize types: let K_X=1 if X is a knight and 0 if a knave; use the two statements as logical constraints.
+
+Answer:
+Let K_A=1 if A is a knight (truth-teller) and 0 if a knave (liar), and similarly for K_B.
+1) Suppose B is a knight: K_B=1. Then B's first statement "We are both the same type" implies K_A=K_B=1. But B's second statement "A always lies" would then assert K_A=0, contradicting K_A=1. Hence B cannot be a knight. 
+\[K_B=1 \implies (K_A=1 \land K_A=0) \Rightarrow \text{contradiction}\]
+2) Therefore B is a knave: K_B=0. A knave's statements are false. The falsity of "We are both the same type" implies K_A\neq K_B, so K_A=1. The falsity of "A always lies" is consistent with A being a knight. 
+\[K_B=0,\ \text{"same type" false} \Rightarrow K_A\neq K_B \Rightarrow K_A=1\]
+Conclusion: A is a knight and B is a knave.
+
+[Source: https://www.tradermath.org/brainteasers/two-sentences-two-types]
+========================================
+
+[Q45] Two Bills, One Price, One Bet
+----------------------------------------
+Category: Finance
+
+You and a friend each hold a $100 bill. Nature chooses the state: either both bills are real or both are fake (you do not know the probability). Your friend commits to the following deal, and you may choose any combination:
+
+1) You may sell your bill to your friend for $20, or buy your friend's bill for $20 (at most one of these, or neither).
+
+2) You may also place a 1-to-1 bet on the state (real vs. fake): choose a stake \(s\ge 0\) and a side; if you guess correctly you win \(+s\), otherwise you lose \(-s\).
+
+Assume fake bills are worth $0 and real bills are worth face value. What is the maximum amount of money you can guarantee (a worst-case payoff) no matter which state occurs?
+
+Hints:
+- Treat this as a maximin problem: pick actions to maximize the minimum payoff across the two states.
+- The bet is a way to transfer payoff from one state to the other; choose the stake to equalize worst-case outcomes.
+- Consider the payoff if you buy the other bill for $20 and then choose a bet direction and size to hedge the state uncertainty.
+
+Answer:
+Let the two states be:
+- \(R\): both bills are real (each worth $100).
+- \(F\): both bills are fake (each worth $0).
+
+Choose the action: buy your friend’s bill for $20. Then you hold two bills.
+- If \(R\) occurs, the bills are worth $200 total.
+- If \(F\) occurs, the bills are worth $0 total.
+
+Now use the 1-to-1 bet to hedge. Bet on \(F\) with stake \(s\). This adds \(+s\) in state \(F\) and \(-s\) in state \(R\).
+
+Total payoff (net wealth from the two bills minus the $20 paid, plus bet outcome):
+- In \(R\): \(200 - 20 - s = 180 - s\).
+- In \(F\): \(0 - 20 + s = -20 + s\).
+
+To maximize the guaranteed (worst-case) payoff, equalize these two:
+\[180 - s = -20 + s\]
+Solving gives \(200 = 2s\), so \(s = 100\).
+
+Then the guaranteed payoff is
+\[180 - 100 = 80\]
+(and in \(F\) it is \(-20 + 100 = 80\) as well).
+
+Maximum guaranteed amount: \(\$80\).
+
+Why this is optimal: the trade (buy for $20) creates dispersion across states (\(+180\) vs \(-20\) before betting), and the largest equalization you can achieve comes from picking \(s\) to balance them; no other initial trade yields a higher equalized minimum.
+
+[Source: https://www.tradermath.org/brainteasers/two-bills-one-price-one-bet]
+========================================
+
+[Q46] Unique Permutations of the Mississipi
+----------------------------------------
+Category: Probability
+
+You are given the 11-letter string \(\text{MISSISSIPPI}\). Because several letters repeat, many rearrangements look identical. How many distinct permutations (unique arrangements) can you form?
+
+Hints:
+- Start from the number of permutations if all 11 letters were distinct.
+- Count how many times each letter repeats and correct for overcounting.
+- Use the multinomial coefficient: divide by factorials of repeated counts.
+
+Answer:
+Treat the word as a multiset of letters. There are 11 total positions.
+
+If all letters were distinct, there would be \(11!\) permutations.
+
+Count repeated letters in \(\text{MISSISSIPPI}\):
+- \(I\) appears 4 times,
+- \(S\) appears 4 times,
+- \(P\) appears 2 time,
+- \(M\) appears 1 time.
+
+Swapping identical letters does not create a new arrangement, so we divide by \(4!\) for the \(I\)'s and by \(4!\) for the \(S\)'s:
+\[\frac{11!}{4!\,4!\,2!}\]Compute:
+\[\frac{11!}{4!\,4!\,2!}=\frac{39916800}{1152}=34650\]
+So the number of unique arrangements is \(34650\).
+
+[Source: https://www.tradermath.org/brainteasers/unique-permutations-of-mississipi]
+========================================
+
+[Q47] Watermelon II
+----------------------------------------
+Category: Reasoning
+
+A watermelon weighs 2000 grams and is initially 98% water by weight. After drying, it becomes 96% water by weight. Assuming only water is removed (the non-water mass stays constant), what is the watermelon’s new weight?
+
+Hints:
+- Track what does not change: the dry matter (non-water) mass.
+- Initially, 98% water means 2% solids.
+- After drying, 96% water means 4% solids.
+
+Answer:
+Let total initial weight be \(W_0=2000\). Initially water is 98%, so solids are 2%, hence solid mass is \(S=0.02\cdot 2000=40\) grams. Drying removes only water, so \(S\) stays 40 grams.
+
+After drying, water is 96%, so solids are 4% of the new weight \(W_1\). Thus \(0.04\,W_1=40\), giving \(W_1=\frac{40}{0.04}=1000\) grams.
+
+[Source: https://www.tradermath.org/brainteasers/watermelon-ii]
+========================================
+
+[Q48] White After White in a Colorful Bag
+----------------------------------------
+Category: Probability
+
+A bag contains 6 items: 3 white, 2 blue, and 1 red. You draw one item at random; it turns out to be white. Without replacement, what is the probability that the second item you draw is also white?
+
+Hints:
+- Work with the minimal integer composition: 3 white, 2 blue, 1 red.
+- Condition on the first draw being white, how many whites and total items remain?
+- The second draw is from a 5-item bag; compute the remaining white fraction.
+
+Answer:
+Let the initial counts be 3 white, 2 blue, 1 red (total 6). 
+
+Given the first draw is white, the remaining bag has 2 white out of 5 total. Thus the conditional probability is \[P(\text{second white} \mid \text{first white}) = \frac{3-1}{6-1} = \frac{2}{5}.\] 
+
+Without replacement, conditioning on a white first removes one white and one total item; the second-draw probability is the remaining white proportion, 2 out of 5.
+
+[Source: https://www.tradermath.org/brainteasers/white-after-white-in-a-colorful-bag]
+========================================
+
+[Q49] Unequal Dice, Winner’s Bill
+----------------------------------------
+Category: Probability
+
+You roll a fair 30-sided die; your opponent rolls a fair 20-sided die. The higher roll wins, and on ties the 20-sided die wins. The loser pays a dollar amount equal to the winning roll. What is the expected payoff (in dollars) for the 30-sided player and for the 20-sided player?
+
+Hints:
+- Condition on the 20-sided die’s outcome y and sum over the 30-sided outcomes.
+- Write sums like \(\sum_{x=y+1}^{30} x\) using triangular numbers \(S_n = n(n+1)/2\).
+- Compute payments in two parts: expected payment from the 20-sided to the 30-sided minus the reverse.
+
+Answer:
+Let  \[X \sim \text{Unif}\{1,\dots,30\}\] and \[Y \sim \text{Unif}\{1,\dots,20\}\] be independent. 
+
+The 30-sided player’s payoff is \(X\) if \(X>Y\), and \(-Y\) if \(Y\ge X\) (ties go to the 20-sided player). Thus the expected payoff is \[E=\frac{1}{30\cdot20}\sum_{y=1}^{20}\left(\sum_{x=y+1}^{30} x + \sum_{x=1}^{y}(-y)\right).\] Compute each part: \[\sum_{x=y+1}^{30} x = S_{30}-S_y \quad\text{with}\quad S_n=\frac{n(n+1)}{2},\] and \[\sum_{x=1}^{y}(-y)=-y^2.\] Therefore \[E=\frac{1}{600}\sum_{y=1}^{20}\big(S_{30}-S_y-y^2\big)=\frac{1}{600}\left(20S_{30}-\frac{1}{2}\big(\sum_{y=1}^{20}3y^2+\sum_{y=1}^{20}y\big)\right).\] Using \(S_{30}=465\), \(\sum_{y=1}^{20} y=210\), and \(\sum_{y=1}^{20} y^2=2870\), we get \[E=\frac{1}{600}\big(20\cdot465-\tfrac{1}{2}(3\cdot2870+210)\big)=\frac{489}{600}=\frac{163}{20}=8.15.\] Hence, the 30-sided player’s EV is \(\boxed{8.15}\) dollars and the 20-sided player’s EV is \(\boxed{-8.15}\) dollars.
+
+[Source: https://www.tradermath.org/brainteasers/unequal-dice-winner-s-bill]
+========================================
+
+[Q50] Windy Commute, Harmonic Mean Trap
+----------------------------------------
+Category: Math
+
+You bike from home to a supermarket and back along a straight road.
+
+On Monday there is no wind and your biking speed is constant at \(20\,\text{km/h}\). The round trip takes \(30\) minutes.
+
+On Tuesday there is a constant wind of \(5\,\text{km/h}\) blowing from the supermarket toward your home. You still produce the same effort as Monday (so your speed in still air would be \(20\,\text{km/h}\)).
+
+How long does the round trip take on Tuesday?
+
+Hints:
+- Convert 30 minutes into hours and infer the round-trip distance from Monday.
+- On Tuesday, the outbound and inbound speeds differ: \(20-5\) versus \(20+5\).
+- Time adds, speeds don’t; the relevant average speed over equal distances is harmonic.
+
+Answer:
+From Monday, \(30\) minutes is \(0.5\) hours, so the Monday round-trip distance is \(20\times 0.5=10\) km. The one-way distance is therefore \(5\) km.
+
+On Tuesday, the wind opposes you going to the supermarket and assists you returning. So the outbound speed is \(20-5=15\,\text{km/h}\) and the inbound speed is \(20+5=25\,\text{km/h}\).
+
+The total time is
+\[T=\frac{5}{15}+\frac{5}{25}=\frac{1}{3}+\frac{1}{5}=\frac{8}{15}\text{ hours}.\]
+Convert to minutes: \(\frac{8}{15}\times 60=32\) minutes.
+
+So the Tuesday round trip takes \(32\) minutes.
+
+[Source: https://www.tradermath.org/brainteasers/windy-commute-harmonic-mean-trap]
+========================================
